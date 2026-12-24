@@ -1,0 +1,13 @@
+PORTAL MARCOS JIMENEZ
+
+Probar: abre index.html en tu navegador. Sin Supabase funciona en modo de prueba (lo que subas se borra al recargar).
+
+Ponerlo en línea:
+1. Crea un proyecto en supabase.com.
+2. En SQL Editor, pega supabase.sql (cambia antes el correo) y ejecútalo.
+3. En Authentication, crea tu usuario con ese mismo correo y desactiva el registro de usuarios nuevos.
+4. En index.html, completa SUPABASE_URL y SUPABASE_ANON_KEY. Nunca uses la clave service_role.
+5. Sube la carpeta completa a tu hosting (Netlify, Vercel o GitHub Pages).
+
+Importante: todo lo que subas es público. No subas contratos ni datos personales de clientes.
+El límite de tamaño por archivo depende de tu plan de Supabase.

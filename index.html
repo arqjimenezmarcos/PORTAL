@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marcos Jimenez | Proyectos</title>
+<link rel="icon" href="marca/logo-mj-arcos.svg">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f4f5;--card:#fff;--tx:#0f1823;--mut:#56636f;--ac:#2f5d86;--ln:#d5dbe1;--o:#c8973f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html,body{height:100%}body{display:flex;flex-direction:column;background:var(--bg);color:var(--tx);font:15px/1.5 Jost,system-ui,sans-serif}
+h1,h2{font-weight:400;line-height:1.1}h1{font-size:clamp(2rem,6vw,4rem)}h2{font-size:1.7rem;margin-bottom:14px}
+header{display:flex;gap:18px;align-items:center;padding:10px 4vw;border-bottom:1px solid var(--ln)}header a{color:inherit;text-decoration:none}.logo{display:flex;gap:10px;align-items:center;margin-right:auto;letter-spacing:.2em}
+main{flex:1;min-height:0;overflow:auto;position:relative;animation:in .35s}@keyframes in{from{opacity:0}}@media(prefers-reduced-motion:reduce){main{animation:none!important}}
+.pad{padding:4vh 4vw}.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:4px;overflow:hidden;color:inherit;text-decoration:none;display:block}.card span{display:block;padding:10px 12px}.card img,.card>svg{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.stage{position:relative;height:100%;min-height:340px;background:#0f1823;color:#fff;overflow:hidden}.stage>img,.stage>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.over{position:absolute;left:4vw;right:4vw;bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:end;text-shadow:0 1px 8px #000}.over>div:first-child{margin-right:auto}
+button,.btn,input,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--ln);border-radius:4px;padding:8px 13px;text-decoration:none;cursor:pointer}button[aria-pressed=true],.main{background:var(--ac);color:var(--bg);border-color:var(--ac)}.stage button{color:var(--tx);text-shadow:none}.stage button[aria-pressed=true]{color:var(--bg)}
+.pin{position:absolute;transform:translate(-50%,-50%);border-radius:20px}
+.split{display:grid;grid-template-columns:1fr 240px;height:100%}.side{overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--ln)}
+.plan{position:relative;max-width:760px;margin:auto}.plan>img,.plan>svg{display:block;width:100%}
+footer{display:flex;gap:6px;padding:8px 4vw;border-top:1px solid var(--ln);overflow-x:auto;align-items:center}footer a{color:var(--mut);text-decoration:none;padding:6px 10px;border-bottom:3px solid var(--ln);white-space:nowrap}footer a[aria-current]{color:var(--tx);border-color:var(--o)}footer .next{margin-left:auto;background:var(--o);color:#0f1823;border:0;border-radius:4px}footer:empty{display:none}
+label{display:block}label input,label textarea{width:100%}
+@media(max-width:700px){.split{grid-template-columns:1fr;grid-template-rows:minmax(340px,1fr) auto}.side{flex-direction:row;border:0}.side>*{flex:none}}
+
+/* --- Acabado profesional --- */
+body{letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+header{padding:16px 5vw;gap:28px}header a:not(.logo){font-size:13px;letter-spacing:.08em;color:var(--mut);padding:4px 0;border-bottom:2px solid transparent;transition:.2s}header a:not(.logo):hover{color:var(--tx)}header a[aria-current]{color:var(--tx)!important;border-color:var(--o)!important}
+.pad{max-width:1400px;margin:auto;padding:6vh 5vw}h1{font-weight:400;letter-spacing:-.015em}
+.hero{position:relative;height:68%;min-height:360px;overflow:hidden;color:#fff;background:#0f1823}.hero>img,.hero>svg{width:100%;height:100%;object-fit:cover}
+.hero::after,.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(7,12,19,.88),rgba(7,12,19,.35) 35%,transparent 60%)}
+.hero>div{position:absolute;z-index:1;left:5vw;right:5vw;bottom:32px}.hero h1{max-width:14ch;margin-bottom:10px}.hero a{display:inline-block;margin-top:18px;background:var(--o);color:#0f1823;padding:11px 22px;border-radius:2px;text-decoration:none}
+.tools{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end;margin-bottom:28px}.tools input{width:min(340px,100%);background:transparent;border:0;border-bottom:1px solid var(--ln);border-radius:0;padding:10px 0}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:28px}.card{background:none;border:0;border-radius:2px}.card img,.card>svg{aspect-ratio:3/2;transition:transform .5s}.card:hover img{transform:scale(1.035)}.card{overflow:hidden}.card span{position:relative;background:var(--bg);padding:14px 0;color:var(--mut)}.card b{display:block;color:var(--tx);font-weight:400;font-size:1.35rem}.card br{display:none}
+.stage .over{z-index:2;bottom:28px;left:5vw;right:5vw;text-shadow:0 1px 10px rgba(0,0,0,.6)}.stage .pin{z-index:1}.over p{margin:8px 0 14px;max-width:62ch;opacity:.9}
+button,.btn{border-radius:2px;transition:.2s}button:hover{border-color:var(--o)}
+.stage button{background:rgba(10,17,26,.55);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.28);color:#fff;margin-right:6px}.stage button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0f1823}
+input[type=range]{display:block;width:260px;max-width:100%;accent-color:#c8973f;background:none;border:0;padding:8px 0}
+footer{padding:12px 5vw;gap:22px}footer a{border-bottom-width:2px;padding:8px 2px;font-size:14px}footer .next{padding:10px 22px;border:0}
+:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+@media(max-width:700px){header{gap:16px}.logo{letter-spacing:.1em;font-size:0}footer .next{display:none}.over p{display:none}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#inicio"><svg width="36" height="36" viewBox="-55 -48 110 110" fill="none" stroke-width="15" aria-hidden="true"><g transform="translate(0,-.5)"><path d="M-45 47.5V-10A22.5 22.5 0 0 1 0-10V8M0-10A22.5 22.5 0 0 1 45-10" stroke="currentColor"/><path d="M45-10.6V25A22.5 22.5 0 0 1 0 25" stroke="#c8973f"/></g></svg>MARCOS JIMENEZ</a><a href="#inicio">Proyectos</a><a href="#contacto">Contacto</a><a href="#subir" id="nsub">Subir</a></header><main id="m"></main><footer id="f"></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// 1) Pega aquí los datos de tu proyecto Supabase (Settings > API). Usa solo la clave "anon public".
+const SUPABASE_URL='';
+const SUPABASE_ANON_KEY='';
+const sb=SUPABASE_URL&&window.supabase?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+let session=null;
+const $=i=>document.getElementById(i),el=(t,p,...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const svg=(h,v='0 0 800 450')=>{const d=el('div');d.innerHTML=`<svg viewBox="${v}" preserveAspectRatio="xMidYMid slice">${h}</svg>`;return d.firstChild};
+const house='<path fill="#7d9ab5" d="M0 0h800v450H0z"/><path fill="#33404a" d="M0 370h800v80H0z"/><path fill="#d9d6cf" d="M250 130h370v110H250z"/><path fill="#a79f92" d="M280 240h320v130H280z"/><path fill="#e8c88a" d="M280 150h90v70h-90zm105 0h90v70h-90zM310 265h130v105H310zm160 0h100v75H470z"/><path fill="#f0eee9" d="M230 120h410v14H230zm30 114h370v12H260z"/>';
+const room=c=>`<path fill="${c}" d="M0 0h800v450H0z"/><path fill="#8a7a68" d="M0 450 180 320H620L800 450Z"/><path fill="#cdd9e2" d="M250 90h300v190H250z"/><path fill="none" stroke="#5d6a74" stroke-width="5" d="M400 90v190M0 0 180 90V320M800 0 620 90V320H180M180 90H620"/><path fill="#33404a" d="M270 300h260v65H270z"/>`;
+// Proyectos de muestra: desaparecen cuando publiques el primero tuyo.
+const DEMOS=[{"id":"mjcasavictor","name":"Casa Víctor","client":"Familia Víctor & Asociados","desc":"Residencia unifamiliar contemporánea de doble altura en hormigón visto, madera tibia y cristal.","day":{"url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Fachada Principal","url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1900&q=85"},{"name":"Pórtico y Voladizo","url":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1900&q=85"},{"name":"Terraza, Piscina y BBQ","url":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Sala Principal y Doble Altura","url":"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85","info":"48.5 m² · Porcelanato piedra gris mate · Cielo suspendido con luz indirecta 2700K · Nogal natural","level":"PLANTA BAJA","x":32,"y":56,"go":[{"t":1,"label":"Ir a Cocina de Autor","x":66,"y":52},{"t":2,"label":"Ir a Comedor y Bar","x":42,"y":62}]},{"name":"Cocina de Autor con Isla","url":"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=2000&q=85","info":"31.0 m² · Piedra sinterizada Calacatta · Herrajes negros satinados · Campana cilíndrica minimalista","level":"PLANTA BAJA","x":58,"y":36,"go":[{"t":2,"label":"Pasar a Comedor y Bar","x":74,"y":56},{"t":0,"label":"Volver a Sala Principal","x":26,"y":54}]},{"name":"Comedor Integrado y Bar","url":"https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=2000&q=85","info":"34.8 m² · Mesa monolítica en mármol travertino · Vitrina retroiluminada para cava · Lámpara escultural","level":"PLANTA BAJA","x":74,"y":60,"go":[{"t":3,"label":"Subir a Dormitorio Master","x":80,"y":44},{"t":1,"label":"Ver Cocina","x":35,"y":50}]},{"name":"Dormitorio Master & Terraza","url":"https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=85","info":"44.2 m² · Cabecero tapizado en lino belga · Paneles acanalados · Iluminación lineal suspendida","level":"PLANTA ALTA","x":68,"y":42,"go":[{"t":4,"label":"Entrar a Baño Spa & Vestidor","x":72,"y":54},{"t":0,"label":"Bajar a Planta Baja","x":24,"y":60}]},{"name":"Baño Spa & Walk-in Closet","url":"https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=2000&q=85","info":"22.4 m² · Ducha lluvia empotrada en bronce cepillado · Espejos retroiluminados · Cuarzo ahumado","level":"PLANTA ALTA","x":38,"y":38,"go":[{"t":3,"label":"Volver a Dormitorio Master","x":34,"y":55}]}]},{"id":"mjpabellonaltiplano","name":"Pabellón Altiplano","client":"Grupo Inmobiliario Altiplano","desc":"Villa minimalista horizontal con patios contemplativos, piedra volcánica y carpintería piso-techo.","day":{"url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Espejo de Agua y Fachada","url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1900&q=85"},{"name":"Volumen en Hormigón","url":"https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Salón Contemplativo al Jardín","url":"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=85","info":"64.0 m² · Hormigón arquitectónico abujardado · Roble ahumado · Cerramientos minimalistas negros","level":"PLANTA BAJA","x":40,"y":52,"go":[{"t":1,"label":"Subir a Master Suite","x":70,"y":48}]},{"name":"Master Suite Panorámica","url":"https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=2000&q=85","info":"52.0 m² · Piso de ingeniería en roble · Texturas minerales orgánicas · Domótica integral DALI","level":"PLANTA ALTA","x":65,"y":45,"go":[{"t":0,"label":"Volver a Salón Principal","x":30,"y":55}]}]},{"id":"mjpenthouseaurea","name":"Penthouse Áurea","client":"Dr. Andrés Mendoza","desc":"Interiorismo ejecutivo de lujo silencioso en piso 28 con carpintería a medida y piedra natural.","day":{"url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Terraza Sky Lounge","url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Grand Lounge & Barra de Ónix","url":"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85","info":"58.0 m² · Mármol Sahara Noir · Latón envejecido · Paneles acústicos en nogal americano","level":"PLANTA BAJA","x":48,"y":50,"go":[]}]}];
+const ST=[['exterior','Exterior'],['planos','Planos'],['recorrido','Recorrido'],['carpeta','Carpeta']];
+let items=[],hour=0,ri=0;
+const src=f=>f.url;
+const all=()=>items.length?items:DEMOS;
+const img=(f,alt)=>el('img',{src:src(f),alt});
+function cover(p){return p.day?img(p.day,p.name):svg(house)}
+function home(){const g=el('div',{className:'grid'}),q=el('input',{placeholder:'Buscar proyecto o cliente',ariaLabel:'Buscar'}),first=all()[0];
+const draw=()=>{g.textContent='';for(const p of all().filter(p=>(p.name+' '+p.client).toLowerCase().includes(q.value.toLowerCase())))g.append(el('a',{className:'card',href:`#p-${p.id}-exterior`},cover(p),el('span',{},el('b',{textContent:p.name}),p.client||'')));if(!g.children.length)g.textContent='No encontramos ese proyecto. Revisa el nombre.'};q.oninput=draw;draw();
+const hero=el('div',{className:'hero'},cover(first),el('div',{},el('h1',{textContent:'Tu proyecto, antes de construirlo'}),el('p',{textContent:'Recorre fachadas, planos y ambientes en un solo lugar.'}),el('a',{href:`#p-${first.id}-exterior`,textContent:'Recorrer '+first.name})));
+return el('div',{},hero,el('div',{className:'pad'},el('div',{className:'tools'},el('h2',{textContent:'Proyectos'}),q),g))}
+function exterior(p){let a=cover(p);const s=el('div',{className:'stage'},a),n=p.night&&img(p.night,'Vista de noche');if(n)s.append(n);
+const light=()=>{const v=hour/100;if(n)n.style.opacity=v;else a.style.filter=`brightness(${1-v*.6}) sepia(${v<.7?v*.6:.1})`};
+const r=el('input',{type:'range',value:hour,ariaLabel:'Hora del día',oninput:e=>{hour=+e.target.value;light()}});light();
+const views=(p.facades||[]).map((f,i)=>el('button',{textContent:f.name,ariaPressed:String(!i),onclick:e=>{a.src=f.url;a.alt=f.name;views.forEach(b=>b.ariaPressed=String(b===e.target))}}));
+s.append(el('div',{className:'over'},el('div',{},el('h1',{textContent:p.name}),el('p',{textContent:p.desc||''}),...views),el('label',{},'Día · atardecer · noche',r)));return s}
+function planos(p){const d=el('div',{className:'pad'},el('h2',{textContent:'Planos'})),R=p.rooms||[],go=i=>{ri=i;location.hash=`p-${p.id}-recorrido`};
+if(p.plan){d.append(el('div',{className:'plan'},img(p.plan,'Plano')));return d}
+const levels=[...new Set(R.filter(x=>x.level).map(x=>x.level))];if(!levels.length){d.append('Este proyecto todavía no tiene plano.');return d}
+d.append(el('p',{textContent:'Esquema de ejemplo. Toca un ambiente para entrar.'}));
+for(const l of levels){const box=el('div',{className:'plan'},svg('<path fill="none" stroke="#8fb0cc" stroke-width="3" d="M5 5h390v250H5zM200 5v160M5 165h390"/>','0 0 400 260'));
+R.forEach((x,i)=>{if(x.level!==l)return;const b=el('button',{className:'pin',textContent:x.name,onclick:()=>go(i)});b.style.left=x.x+'%';b.style.top=x.y+'%';box.append(b)});d.append(el('h2',{textContent:l}),box)}return d}
+function recorrido(p){const R=p.rooms||[];if(!R.length)return el('div',{className:'pad',textContent:'Aún no hay fotos de ambientes.'});
+ri=(ri+R.length)%R.length;const x=R[ri],s=el('div',{className:'stage'},img(x,x.name));const to=i=>{ri=i;render()};
+for(const h of x.go||[]){const b=el('button',{className:'pin',textContent:h.label,onclick:()=>to(h.t)});b.style.left=h.x+'%';b.style.top=h.y+'%';s.append(b)}
+s.append(el('div',{className:'over'},el('div',{},el('h1',{textContent:x.name}),el('p',{textContent:x.info||''}),`Ambiente ${ri+1} de ${R.length}`),el('button',{textContent:'Anterior',onclick:()=>to(ri-1)}),el('button',{textContent:'Siguiente ambiente',onclick:()=>to(ri+1)})));
+const side=el('div',{className:'side'},...R.map((y,i)=>el('button',{textContent:y.name,ariaPressed:String(i===ri),onclick:()=>to(i)})));return el('div',{className:'split'},s,side)}
+function carpeta(p){const g=el('div',{className:'grid'});for(const f of p.files||[]){const a=el('a',{className:'card',href:src(f),target:'_blank',rel:'noopener'});if(f.type.startsWith('image/'))a.append(img(f,''));a.append(el('span',{textContent:f.name}));g.append(a)}
+if(!g.children.length)g.textContent='Cuando haya documentos de tu proyecto, aparecerán aquí.';return el('div',{className:'pad'},el('h2',{textContent:'Carpeta del proyecto'}),g)}
+// Escribe aquí tus datos (WhatsApp solo números, con código de país). Los vacíos no se muestran.
+const CONTACTO={whatsapp:'',correo:'',instagram:''};
+function contacto(){const c=CONTACTO,L=[['WhatsApp',c.whatsapp&&'https://wa.me/'+c.whatsapp],['Correo',c.correo&&'mailto:'+c.correo],['Instagram',c.instagram&&'https://instagram.com/'+c.instagram]].filter(x=>x[1]);
+return el('div',{className:'pad'},el('h1',{textContent:'¿Tienes un proyecto en mente?'}),el('p',{textContent:'Conversemos sobre tu terreno, tus ideas y tus plazos.'}),el('br'),...L.map(([t,h])=>el('a',{className:'btn',href:h,target:'_blank',rel:'noopener',textContent:t})))}
+const form=el('div',{className:'pad'});
+form.innerHTML='<h2>Subir un proyecto</h2><p id="mode">Modo de prueba: se borra al recargar.</p><div class="grid"><label>Nombre<input id="fn"></label><label>Cliente<input id="fc"></label><label>Descripción<textarea id="fd" rows="1"></textarea></label><label>Render de día<input type="file" id="fday" accept="image/*"></label><label>Render de noche<input type="file" id="fnight" accept="image/*"></label><label>Plano<input type="file" id="fplan" accept="image/*"></label><label>Ambientes (el nombre del archivo es el título)<input type="file" id="frooms" multiple accept="image/*"></label><label>Documentos<input type="file" id="fmore" multiple accept="image/*,video/*,.pdf"></label></div><br><button class="main" id="save">Publicar proyecto</button> <span id="msg" role="status"></span>';
+function render(){const h=location.hash.slice(1).split('-'),m=$('m'),f=$('f');m.textContent='';f.textContent='';
+if(h[0]==='p'){const p=all().find(x=>x.id===h[1]);if(!p){m.append(home());return}const k=Math.max(0,ST.findIndex(s=>s[0]===h[2]));
+m.append([exterior,planos,recorrido,carpeta][k](p));ST.forEach((s,i)=>{const a=el('a',{href:`#p-${p.id}-${s[0]}`,textContent:s[1]});if(i===k)a.ariaCurrent='step';f.append(a)});
+const n=ST[k+1];f.append(el('a',{className:'next',href:n?`#p-${p.id}-${n[0]}`:'#contacto',textContent:n?'Seguir a '+n[1]:'Conversemos'}))}
+else m.append(h[0]==='subir'?(sb&&!session?login:form):h[0]==='contacto'?contacto():home())}
+const mark=()=>document.querySelectorAll('header a:not(.logo)').forEach(a=>a.ariaCurrent=a.hash===(location.hash||'#inicio')?'page':null);
+addEventListener('hashchange',()=>{mark();$('m').scrollTop=0});mark();
+let last='';addEventListener('hashchange',()=>{const id=location.hash.split('-')[1];if(id!==last){ri=0;hour=0;last=id}const m=$('m');m.style.animation='none';render();m.offsetWidth;m.style.animation=''});
+render();
+form.querySelector('#save').onclick=async e=>{const q=i=>form.querySelector('#'+i),msg=q('msg'),b=e.target,name=q('fn').value.trim();if(!name){msg.textContent='Escribe el nombre del proyecto.';return}b.disabled=true;msg.textContent='Subiendo…';
+try{const up=async f=>{const o={name:f.name.replace(/\.\w+$/,''),type:f.type};if(sb){const path=crypto.randomUUID()+'.'+f.name.split('.').pop().toLowerCase(),{error}=await sb.storage.from('proyectos').upload(path,f);if(error)throw error;o.url=sb.storage.from('proyectos').getPublicUrl(path).data.publicUrl}else o.url=URL.createObjectURL(f);return o},one=async i=>q(i).files[0]?up(q(i).files[0]):null,many=async i=>{const a=[];for(const f of q(i).files)a.push(await up(f));return a};
+const p={name,client:q('fc').value.trim(),desc:q('fd').value.trim(),day:await one('fday'),night:await one('fnight'),plan:await one('fplan'),rooms:await many('frooms'),files:await many('fmore')},id=Date.now().toString(36);
+if(sb){const {error}=await sb.from('projects').insert({id,data:p});if(error)throw error}items=[{...p,id},...items.filter(x=>x.id!==id)];msg.textContent='';location.hash=`p-${id}-exterior`}
+catch(x){msg.textContent='No se pudo subir: '+x.message}b.disabled=false};
+// --- Acceso del autor y carga de proyectos ---
+const login=el('div',{className:'pad'});
+login.innerHTML='<h2>Acceso del autor</h2><div class="grid"><label>Correo<input id="le" type="email"></label><label>Clave<input id="lp" type="password"></label></div><br><button class="main" id="in">Entrar</button> <span id="lm" role="status"></span>';
+login.querySelector('#in').onclick=async()=>{const {error}=await sb.auth.signInWithPassword({email:login.querySelector('#le').value,password:login.querySelector('#lp').value});login.querySelector('#lm').textContent=error?'Correo o clave incorrectos.':''};
+async function load(){const {data,error}=await sb.from('projects').select('*').order('created_at',{ascending:false});if(error){$('m').prepend(el('p',{className:'pad',textContent:'No se pudieron cargar los proyectos.'}));return}items=data.map(r=>({...r.data,id:r.id}));if(location.hash!=='#subir')render()}
+if(sb){form.querySelector('#mode').textContent='Los archivos quedan guardados y son visibles para quien entre a la página.';sb.auth.onAuthStateChange((e,s)=>{session=s;if(location.hash==='#subir')render()});load()}
+</script>
+</body>
+</html>
