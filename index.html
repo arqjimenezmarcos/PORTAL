@@ -6,7 +6,12 @@
 <title>Marcos Jimenez | Proyectos</title>
 <link rel="icon" href="marca/logo-mj-arcos.svg">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <style>
+.v3d{position:relative;height:100%;min-height:420px;overflow:hidden;background:linear-gradient(#dfe7ee,#f2f4f5)}.v3d canvas{display:block;position:absolute;inset:0;cursor:grab;touch-action:none}
+.bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--ln);border-radius:4px;backdrop-filter:blur(8px)}
+.bar input[type=range]{display:block;width:130px;padding:0;accent-color:var(--o)}.bar label{font-size:13px}.v3d p{position:absolute;left:14px;top:12px;right:14px;color:#0f1823}.v3d.noche p{color:#f2f4f5}
 :root{--bg:#f2f4f5;--card:#fff;--tx:#0f1823;--mut:#56636f;--ac:#2f5d86;--ln:#d5dbe1;--o:#c8973f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}
@@ -45,7 +50,7 @@ footer{padding:12px 5vw;gap:22px}footer a{border-bottom-width:2px;padding:8px 2p
 </style>
 </head>
 <body>
-<header><a class="logo" href="#inicio"><svg width="36" height="36" viewBox="-55 -48 110 110" fill="none" stroke-width="15" aria-hidden="true"><g transform="translate(0,-.5)"><path d="M-45 47.5V-10A22.5 22.5 0 0 1 0-10V8M0-10A22.5 22.5 0 0 1 45-10" stroke="currentColor"/><path d="M45-10.6V25A22.5 22.5 0 0 1 0 25" stroke="#c8973f"/></g></svg>MARCOS JIMENEZ</a><a href="#inicio">Proyectos</a><a href="#contacto">Contacto</a><a href="#subir" id="nsub">Subir</a></header><main id="m"></main><footer id="f"></footer>
+<header><a class="logo" href="#inicio"><svg width="36" height="36" viewBox="-55 -48 110 110" fill="none" stroke-width="15" aria-hidden="true"><g transform="translate(0,-.5)"><path d="M-45 47.5V-10A22.5 22.5 0 0 1 0-10V8M0-10A22.5 22.5 0 0 1 45-10" stroke="currentColor"/><path d="M45-10.6V25A22.5 22.5 0 0 1 0 25" stroke="#c8973f"/></g></svg>MARCOS JIMENEZ</a><a href="#inicio">Proyectos</a><a href="#contacto">Contacto</a><a href="#subir" id="nsub">Subir</a><button id="tema" type="button"></button></header><main id="m"></main><footer id="f"></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // 1) Pega aquí los datos de tu proyecto Supabase (Settings > API). Usa solo la clave "anon public".
@@ -59,7 +64,7 @@ const house='<path fill="#7d9ab5" d="M0 0h800v450H0z"/><path fill="#33404a" d="M
 const room=c=>`<path fill="${c}" d="M0 0h800v450H0z"/><path fill="#8a7a68" d="M0 450 180 320H620L800 450Z"/><path fill="#cdd9e2" d="M250 90h300v190H250z"/><path fill="none" stroke="#5d6a74" stroke-width="5" d="M400 90v190M0 0 180 90V320M800 0 620 90V320H180M180 90H620"/><path fill="#33404a" d="M270 300h260v65H270z"/>`;
 // Proyectos de muestra: desaparecen cuando publiques el primero tuyo.
 const DEMOS=[{"id":"mjcasavictor","name":"Casa Víctor","client":"Familia Víctor & Asociados","desc":"Residencia unifamiliar contemporánea de doble altura en hormigón visto, madera tibia y cristal.","day":{"url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Fachada Principal","url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1900&q=85"},{"name":"Pórtico y Voladizo","url":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1900&q=85"},{"name":"Terraza, Piscina y BBQ","url":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Sala Principal y Doble Altura","url":"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85","info":"48.5 m² · Porcelanato piedra gris mate · Cielo suspendido con luz indirecta 2700K · Nogal natural","level":"PLANTA BAJA","x":32,"y":56,"go":[{"t":1,"label":"Ir a Cocina de Autor","x":66,"y":52},{"t":2,"label":"Ir a Comedor y Bar","x":42,"y":62}]},{"name":"Cocina de Autor con Isla","url":"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=2000&q=85","info":"31.0 m² · Piedra sinterizada Calacatta · Herrajes negros satinados · Campana cilíndrica minimalista","level":"PLANTA BAJA","x":58,"y":36,"go":[{"t":2,"label":"Pasar a Comedor y Bar","x":74,"y":56},{"t":0,"label":"Volver a Sala Principal","x":26,"y":54}]},{"name":"Comedor Integrado y Bar","url":"https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=2000&q=85","info":"34.8 m² · Mesa monolítica en mármol travertino · Vitrina retroiluminada para cava · Lámpara escultural","level":"PLANTA BAJA","x":74,"y":60,"go":[{"t":3,"label":"Subir a Dormitorio Master","x":80,"y":44},{"t":1,"label":"Ver Cocina","x":35,"y":50}]},{"name":"Dormitorio Master & Terraza","url":"https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=85","info":"44.2 m² · Cabecero tapizado en lino belga · Paneles acanalados · Iluminación lineal suspendida","level":"PLANTA ALTA","x":68,"y":42,"go":[{"t":4,"label":"Entrar a Baño Spa & Vestidor","x":72,"y":54},{"t":0,"label":"Bajar a Planta Baja","x":24,"y":60}]},{"name":"Baño Spa & Walk-in Closet","url":"https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=2000&q=85","info":"22.4 m² · Ducha lluvia empotrada en bronce cepillado · Espejos retroiluminados · Cuarzo ahumado","level":"PLANTA ALTA","x":38,"y":38,"go":[{"t":3,"label":"Volver a Dormitorio Master","x":34,"y":55}]}]},{"id":"mjpabellonaltiplano","name":"Pabellón Altiplano","client":"Grupo Inmobiliario Altiplano","desc":"Villa minimalista horizontal con patios contemplativos, piedra volcánica y carpintería piso-techo.","day":{"url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Espejo de Agua y Fachada","url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1900&q=85"},{"name":"Volumen en Hormigón","url":"https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Salón Contemplativo al Jardín","url":"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=85","info":"64.0 m² · Hormigón arquitectónico abujardado · Roble ahumado · Cerramientos minimalistas negros","level":"PLANTA BAJA","x":40,"y":52,"go":[{"t":1,"label":"Subir a Master Suite","x":70,"y":48}]},{"name":"Master Suite Panorámica","url":"https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=2000&q=85","info":"52.0 m² · Piso de ingeniería en roble · Texturas minerales orgánicas · Domótica integral DALI","level":"PLANTA ALTA","x":65,"y":45,"go":[{"t":0,"label":"Volver a Salón Principal","x":30,"y":55}]}]},{"id":"mjpenthouseaurea","name":"Penthouse Áurea","client":"Dr. Andrés Mendoza","desc":"Interiorismo ejecutivo de lujo silencioso en piso 28 con carpintería a medida y piedra natural.","day":{"url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Terraza Sky Lounge","url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Grand Lounge & Barra de Ónix","url":"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85","info":"58.0 m² · Mármol Sahara Noir · Latón envejecido · Paneles acústicos en nogal americano","level":"PLANTA BAJA","x":48,"y":50,"go":[]}]}];
-const ST=[['exterior','Exterior'],['planos','Planos'],['recorrido','Recorrido'],['carpeta','Carpeta']];
+const ST=[['exterior','Exterior'],['modelo','Modelo 3D'],['planos','Planos'],['recorrido','Recorrido'],['carpeta','Carpeta']];
 let items=[],hour=0,ri=0;
 const src=f=>f.url;
 const all=()=>items.length?items:DEMOS;
@@ -92,19 +97,18 @@ const CONTACTO={whatsapp:'',correo:'',instagram:''};
 function contacto(){const c=CONTACTO,L=[['WhatsApp',c.whatsapp&&'https://wa.me/'+c.whatsapp],['Correo',c.correo&&'mailto:'+c.correo],['Instagram',c.instagram&&'https://instagram.com/'+c.instagram]].filter(x=>x[1]);
 return el('div',{className:'pad'},el('h1',{textContent:'¿Tienes un proyecto en mente?'}),el('p',{textContent:'Conversemos sobre tu terreno, tus ideas y tus plazos.'}),el('br'),...L.map(([t,h])=>el('a',{className:'btn',href:h,target:'_blank',rel:'noopener',textContent:t})))}
 const form=el('div',{className:'pad'});
-form.innerHTML='<h2>Subir un proyecto</h2><p id="mode">Modo de prueba: se borra al recargar.</p><div class="grid"><label>Nombre<input id="fn"></label><label>Cliente<input id="fc"></label><label>Descripción<textarea id="fd" rows="1"></textarea></label><label>Render de día<input type="file" id="fday" accept="image/*"></label><label>Render de noche<input type="file" id="fnight" accept="image/*"></label><label>Plano<input type="file" id="fplan" accept="image/*"></label><label>Ambientes (el nombre del archivo es el título)<input type="file" id="frooms" multiple accept="image/*"></label><label>Documentos<input type="file" id="fmore" multiple accept="image/*,video/*,.pdf"></label></div><br><button class="main" id="save">Publicar proyecto</button> <span id="msg" role="status"></span>';
+form.innerHTML='<h2>Subir un proyecto</h2><p id="mode">Modo de prueba: se borra al recargar.</p><div class="grid"><label>Nombre<input id="fn"></label><label>Cliente<input id="fc"></label><label>Descripción<textarea id="fd" rows="1"></textarea></label><label>Render de día<input type="file" id="fday" accept="image/*"></label><label>Modelo 3D (.glb)<input type="file" id="fmodel" accept=".glb"></label><label>Render de noche<input type="file" id="fnight" accept="image/*"></label><label>Plano<input type="file" id="fplan" accept="image/*"></label><label>Ambientes (el nombre del archivo es el título)<input type="file" id="frooms" multiple accept="image/*"></label><label>Documentos<input type="file" id="fmore" multiple accept="image/*,video/*,.pdf"></label></div><br><button class="main" id="save">Publicar proyecto</button> <span id="msg" role="status"></span>';
 function render(){const h=location.hash.slice(1).split('-'),m=$('m'),f=$('f');m.textContent='';f.textContent='';
 if(h[0]==='p'){const p=all().find(x=>x.id===h[1]);if(!p){m.append(home());return}const k=Math.max(0,ST.findIndex(s=>s[0]===h[2]));
-m.append([exterior,planos,recorrido,carpeta][k](p));ST.forEach((s,i)=>{const a=el('a',{href:`#p-${p.id}-${s[0]}`,textContent:s[1]});if(i===k)a.ariaCurrent='step';f.append(a)});
+m.append([exterior,modelo,planos,recorrido,carpeta][k](p));ST.forEach((s,i)=>{const a=el('a',{href:`#p-${p.id}-${s[0]}`,textContent:s[1]});if(i===k)a.ariaCurrent='step';f.append(a)});
 const n=ST[k+1];f.append(el('a',{className:'next',href:n?`#p-${p.id}-${n[0]}`:'#contacto',textContent:n?'Seguir a '+n[1]:'Conversemos'}))}
 else m.append(h[0]==='subir'?(sb&&!session?login:form):h[0]==='contacto'?contacto():home())}
 const mark=()=>document.querySelectorAll('header a:not(.logo)').forEach(a=>a.ariaCurrent=a.hash===(location.hash||'#inicio')?'page':null);
 addEventListener('hashchange',()=>{mark();$('m').scrollTop=0});mark();
 let last='';addEventListener('hashchange',()=>{const id=location.hash.split('-')[1];if(id!==last){ri=0;hour=0;last=id}const m=$('m');m.style.animation='none';render();m.offsetWidth;m.style.animation=''});
-render();
 form.querySelector('#save').onclick=async e=>{const q=i=>form.querySelector('#'+i),msg=q('msg'),b=e.target,name=q('fn').value.trim();if(!name){msg.textContent='Escribe el nombre del proyecto.';return}b.disabled=true;msg.textContent='Subiendo…';
 try{const up=async f=>{const o={name:f.name.replace(/\.\w+$/,''),type:f.type};if(sb){const path=crypto.randomUUID()+'.'+f.name.split('.').pop().toLowerCase(),{error}=await sb.storage.from('proyectos').upload(path,f);if(error)throw error;o.url=sb.storage.from('proyectos').getPublicUrl(path).data.publicUrl}else o.url=URL.createObjectURL(f);return o},one=async i=>q(i).files[0]?up(q(i).files[0]):null,many=async i=>{const a=[];for(const f of q(i).files)a.push(await up(f));return a};
-const p={name,client:q('fc').value.trim(),desc:q('fd').value.trim(),day:await one('fday'),night:await one('fnight'),plan:await one('fplan'),rooms:await many('frooms'),files:await many('fmore')},id=Date.now().toString(36);
+const p={name,client:q('fc').value.trim(),desc:q('fd').value.trim(),day:await one('fday'),night:await one('fnight'),plan:await one('fplan'),model:await one('fmodel'),rooms:await many('frooms'),files:await many('fmore')},id=Date.now().toString(36);
 if(sb){const {error}=await sb.from('projects').insert({id,data:p});if(error)throw error}items=[{...p,id},...items.filter(x=>x.id!==id)];msg.textContent='';location.hash=`p-${id}-exterior`}
 catch(x){msg.textContent='No se pudo subir: '+x.message}b.disabled=false};
 // --- Acceso del autor y carga de proyectos ---
@@ -113,6 +117,58 @@ login.innerHTML='<h2>Acceso del autor</h2><div class="grid"><label>Correo<input 
 login.querySelector('#in').onclick=async()=>{const {error}=await sb.auth.signInWithPassword({email:login.querySelector('#le').value,password:login.querySelector('#lp').value});login.querySelector('#lm').textContent=error?'Correo o clave incorrectos.':''};
 async function load(){const {data,error}=await sb.from('projects').select('*').order('created_at',{ascending:false});if(error){$('m').prepend(el('p',{className:'pad',textContent:'No se pudieron cargar los proyectos.'}));return}items=data.map(r=>({...r.data,id:r.id}));if(location.hash!=='#subir')render()}
 if(sb){form.querySelector('#mode').textContent='Los archivos quedan guardados y son visibles para quien entre a la página.';sb.auth.onAuthStateChange((e,s)=>{session=s;if(location.hash==='#subir')render()});load()}
+// --- Visor 3D ---
+function modelo(p){const box=el('div',{className:'v3d'}),note=el('p',{textContent:'Cargando modelo…'});box.append(note);
+start(p,box,note).catch(()=>note.textContent='No se pudo cargar el visor 3D. Revisa tu conexión y que tu navegador tenga WebGL.');return box}
+async function start(p,box,note){
+const [T,{OrbitControls},{GLTFLoader},{RoomEnvironment}]=await Promise.all([import('three'),import('three/addons/controls/OrbitControls.js'),import('three/addons/loaders/GLTFLoader.js'),import('three/addons/environments/RoomEnvironment.js')]);
+if(!box.isConnected)return;
+const R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.localClippingEnabled=true;box.prepend(R.domElement);
+const S=new T.Scene(),C=new T.PerspectiveCamera(35,1,.1,500),O=new OrbitControls(C,R.domElement);O.enableDamping=true;O.maxPolarAngle=1.52;O.minDistance=6;O.maxDistance=60;O.autoRotateSpeed=.8;
+const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
+const sun=new T.DirectionalLight(0xffffff,3),sky=new T.HemisphereLight(0xcfe0f0,0x6b6258,.6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0004;Object.assign(sun.shadow.camera,{left:-18,right:18,top:18,bottom:-18});S.add(sun,sky);
+const cut=new T.Plane(new T.Vector3(0,-1,0),50),mat=(color,roughness=.85,o={})=>new T.MeshStandardMaterial({color,roughness,clippingPlanes:[cut],side:T.DoubleSide,envMapIntensity:.35,...o});
+const stucco=mat(0xece7de),stone=mat(0x8d8578,.95),wood=mat(0x8a5a36,.6),dark=mat(0x1c2530,.4),glass=mat(0x8fb0cc,.05,{transparent:true,opacity:.35,metalness:.6,emissive:0xffb45e,emissiveIntensity:0,envMapIntensity:1.2}),water=mat(0x2f7f99,.08,{metalness:.4}),grass=mat(0x6f7f55,1),ocre=mat(0xc8973f,.5);
+const house=new T.Group();S.add(house);
+const add=(geo,m,x,y,z,g=house)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=m!==glass;o.receiveShadow=true;g.add(o);return o},bx=(w,h,d,m,x,y,z,g)=>add(new T.BoxGeometry(w,h,d),m,x,y+h/2,z,g);
+const ground=add(new T.CircleGeometry(19,72),grass,0,0,0,S);ground.rotation.x=-Math.PI/2;ground.castShadow=false;
+function arches(n,w,h,x,y,z){const W=n*w,sh=new T.Shape().moveTo(0,0).lineTo(W,0).lineTo(W,h).lineTo(0,h),r=w*.36,top=h-r-.35;
+for(let i=0;i<n;i++){const c=i*w+w/2;sh.holes.push(new T.Path().moveTo(c-r,.02).lineTo(c-r,top).absarc(c,top,r,Math.PI,0,true).lineTo(c+r,.02))}
+add(new T.ExtrudeGeometry(sh,{depth:.45,bevelEnabled:false,curveSegments:32}),stucco,x,y,z)}
+let lamps=[];
+function demo(){bx(13,.3,9,stone,0,0,0);
+arches(4,2.4,3.4,-5.8,.3,2.6);bx(9.6,3.2,.1,glass,-1,.3,1);for(let i=0;i<9;i++)bx(.06,3.2,.12,dark,-5.6+i*1.15,.3,1.02);
+bx(.4,3.4,6,stucco,-5.6,.3,-.4);bx(9.8,3.4,.4,stucco,-1,.3,-3.2);bx(10.2,.3,6.8,stucco,-1,3.7,-.2);
+bx(6,2.8,4.6,stucco,-2.6,4,-1.2);bx(4.4,1.7,.08,glass,-2.2,4.4,1.14);for(let i=0;i<5;i++)bx(.06,1.7,.12,dark,-4.4+i*1.1,4.4,1.16);bx(6.6,.22,5.2,dark,-2.6,6.8,-1.2);
+for(let i=0;i<16;i++)bx(.1,2.8,.3,wood,.55+i*.17,4,1);
+bx(2.6,4.6,5.4,stone,5,.3,-.8);bx(1,2.4,.1,wood,4.6,.3,1.95);bx(1.3,.1,.5,ocre,4.6,2.8,2.1);
+bx(6.4,.34,2.6,stone,-2.6,0,6);bx(5.8,.06,2,water,-2.6,.34,6);for(let i=0;i<3;i++)bx(2,.1*(3-i),.55,stone,4.6,0,4.75+i*.55);
+for(const [x,z,k] of [[-9,-3,1.3],[-8,4,.9],[9,-4,1.5],[9.5,3,1],[1,-8,1.2]]){bx(.25*k,1.6*k,.25*k,wood,x,0,z);for(const [dx,dy,r] of [[0,2.3,1.1],[.6,1.9,.7],[-.5,2,.75]])add(new T.IcosahedronGeometry(r*k,2),grass,x+dx*k,dy*k,z)}
+for(const x of [-3.8,1,4.6]){const l=new T.PointLight(0xffb45e,0,9,1.6);l.position.set(x,2.9,x>4?2.5:1.7);house.add(l);lamps.push(l)}}
+let H=7.2;
+const home=()=>{C.position.set(17,10,21);O.target.set(0,2.4,0)};home();
+if(p.model){const g=(await new GLTFLoader().loadAsync(p.model.url)).scene,b=new T.Box3().setFromObject(g),z=b.getSize(new T.Vector3()),c=b.getCenter(new T.Vector3()),k=14/Math.max(z.x,z.y,z.z);
+g.scale.setScalar(k);g.position.set(-c.x*k,-b.min.y*k,-c.z*k);g.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;for(const m of [].concat(o.material))m.clippingPlanes=[cut]}});house.add(g);H=z.y*k+.1;note.textContent=''}
+else{demo();note.textContent='Modelo de muestra. Arrastra para girar y usa la rueda para acercar.'}
+const clay=mat(0xe9e6e0,.9);let saved=new Map();
+const toggle=(text,fn)=>{const b=el('button',{textContent:text,ariaPressed:'false',onclick:()=>{const on=b.ariaPressed!=='true';b.ariaPressed=String(on);fn(on)}});return b};
+const view=(text,v,t=2.4)=>el('button',{textContent:text,onclick:()=>{C.position.set(...v);O.target.set(0,t,0)}});
+const range=(text,value,fn)=>el('label',{},text,el('input',{type:'range',value,oninput:e=>fn(+e.target.value)}));
+const day=new T.Color(0xfff4e6),dusk=new T.Color(0xff8a45),moon=new T.Color(0x6f8fc4),skies=[['#cfdde9','#f2f4f5'],['#5f6f92','#f0ab76'],['#070c14','#1b2a3d']];
+function light(v){hour=v;const t=v/100,a=.35+t*2.4,n=Math.max(0,(t-.5)*2),k=skies[t<.34?0:t<.72?1:2];
+sun.position.set(Math.cos(a)*18,Math.max(3,16-t*22+n*18),12);sun.color.copy(t<.6?day.clone().lerp(dusk,t/.6):dusk.clone().lerp(moon,(t-.6)/.4));sun.intensity=3-2.4*n;sky.intensity=.6-.4*n;R.toneMappingExposure=1-.15*n;
+S.environmentIntensity=1-n;glass.emissiveIntensity=n*1.4;lamps.forEach(l=>l.intensity=n*25);box.style.background=`linear-gradient(${k})`;box.classList.toggle('noche',t>=.34)}
+box.append(el('div',{className:'bar'},view('Perspectiva',[17,10,21]),view('Frente',[0,4,27]),view('Planta',[0,34,.1],0),
+toggle('Girar',on=>O.autoRotate=on),toggle('Maqueta',on=>house.traverse(o=>{if(!o.isMesh)return;if(on){saved.set(o,o.material);o.material=clay}else o.material=saved.get(o)})),
+range('Día a noche',hour,light),range('Corte en altura',100,v=>cut.constant=v>99?50:H*v/100)));
+light(hour);
+let w=0,h=0;R.setAnimationLoop(()=>{if(!box.isConnected){R.setAnimationLoop(null);pm.dispose();R.dispose();R.forceContextLoss();return}
+if(w!==box.clientWidth||h!==box.clientHeight){w=box.clientWidth;h=box.clientHeight;R.setSize(w,h);C.aspect=w/h;C.fov=w<h?55:35;C.updateProjectionMatrix()}O.update();R.render(S,C)})}
+// --- Tema claro / oscuro ---
+const isDark=()=>(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';
+const label=()=>$('tema').textContent=isDark()?'Modo claro':'Modo oscuro';
+$('tema').onclick=()=>{const t=isDark()?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('tema',t)}catch(e){}label()};label();
+render();
 </script>
 </body>
 </html>
