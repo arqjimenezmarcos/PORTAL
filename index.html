@@ -3,172 +3,3009 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Marcos Jimenez | Proyectos</title>
-<link rel="icon" href="marca/logo-mj-arcos.svg">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap" rel="stylesheet">
-<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<title>MARCOS JIMENEZ | Proyectos y obra</title>
+<meta name="description" content="Marcos Jimenez, arquitecto. Recorre proyectos, planos y ambientes, y conversa por WhatsApp sobre el tuyo.">
+<meta property="og:title" content="Marcos Jimenez | Proyectos y obra">
+<meta property="og:description" content="Recorre tu proyecto antes de construirlo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-55 -48 110 110' fill='none' stroke-width='15'%3E%3Cpath d='M-45 47V-10a22.5 22.5 0 0 1 45 0V8M0-10a22.5 22.5 0 0 1 45 0V25a22.5 22.5 0 0 1-45 0' stroke='%23c8973f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}
+</script>
 <style>
-.v3d{position:relative;height:100%;min-height:420px;overflow:hidden;background:linear-gradient(#dfe7ee,#f2f4f5)}.v3d canvas{display:block;position:absolute;inset:0;cursor:grab;touch-action:none}
-.bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1px solid var(--ln);border-radius:4px;backdrop-filter:blur(8px)}
-.bar input[type=range]{display:block;width:130px;padding:0;accent-color:var(--o)}.bar label{font-size:13px}.v3d p{position:absolute;left:14px;top:12px;right:14px;color:#0f1823}.v3d.noche p{color:#f2f4f5}
-:root{--bg:#f2f4f5;--card:#fff;--tx:#0f1823;--mut:#56636f;--ac:#2f5d86;--ln:#d5dbe1;--o:#c8973f;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0f1823;--card:#172331;--tx:#f2f4f5;--mut:#9aa8b6;--ac:#8fb0cc;--ln:#2a3949;color-scheme:dark}
-*{box-sizing:border-box;margin:0}html,body{height:100%}body{display:flex;flex-direction:column;background:var(--bg);color:var(--tx);font:15px/1.5 Jost,system-ui,sans-serif}
-h1,h2{font-weight:400;line-height:1.1}h1{font-size:clamp(2rem,6vw,4rem)}h2{font-size:1.7rem;margin-bottom:14px}
-header{display:flex;gap:18px;align-items:center;padding:10px 4vw;border-bottom:1px solid var(--ln)}header a{color:inherit;text-decoration:none}.logo{display:flex;gap:10px;align-items:center;margin-right:auto;letter-spacing:.2em}
-main{flex:1;min-height:0;overflow:auto;position:relative;animation:in .35s}@keyframes in{from{opacity:0}}@media(prefers-reduced-motion:reduce){main{animation:none!important}}
-.pad{padding:4vh 4vw}.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
-.card{background:var(--card);border:1px solid var(--ln);border-radius:4px;overflow:hidden;color:inherit;text-decoration:none;display:block}.card span{display:block;padding:10px 12px}.card img,.card>svg{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.stage{position:relative;height:100%;min-height:340px;background:#0f1823;color:#fff;overflow:hidden}.stage>img,.stage>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.over{position:absolute;left:4vw;right:4vw;bottom:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:end;text-shadow:0 1px 8px #000}.over>div:first-child{margin-right:auto}
-button,.btn,input,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--ln);border-radius:4px;padding:8px 13px;text-decoration:none;cursor:pointer}button[aria-pressed=true],.main{background:var(--ac);color:var(--bg);border-color:var(--ac)}.stage button{color:var(--tx);text-shadow:none}.stage button[aria-pressed=true]{color:var(--bg)}
-.pin{position:absolute;transform:translate(-50%,-50%);border-radius:20px}
-.split{display:grid;grid-template-columns:1fr 240px;height:100%}.side{overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--ln)}
-.plan{position:relative;max-width:760px;margin:auto}.plan>img,.plan>svg{display:block;width:100%}
-footer{display:flex;gap:6px;padding:8px 4vw;border-top:1px solid var(--ln);overflow-x:auto;align-items:center}footer a{color:var(--mut);text-decoration:none;padding:6px 10px;border-bottom:3px solid var(--ln);white-space:nowrap}footer a[aria-current]{color:var(--tx);border-color:var(--o)}footer .next{margin-left:auto;background:var(--o);color:#0f1823;border:0;border-radius:4px}footer:empty{display:none}
-label{display:block}label input,label textarea{width:100%}
-@media(max-width:700px){.split{grid-template-columns:1fr;grid-template-rows:minmax(340px,1fr) auto}.side{flex-direction:row;border:0}.side>*{flex:none}}
+/* ==========================================================================
+   SISTEMA DE DISEÑO OFICIAL — MANUAL DE MARCA MARCOS JIMENEZ 2026
+   Azul noche: #0F1823 | Azul acero: #2F5D86 | Azul claro: #8FB0CC
+   Blanco hueso: #F2F4F5 | Ocre obra: #C8973F
+   REGLA ESTRICTA: Prohibido usar texto ocre (#C8973F) sobre fondos claros.
+   ========================================================================== */
+:root {
+  --noche: #0f1823;
+  --acero: #2f5d86;
+  --claro: #8fb0cc;
+  --hueso: #f2f4f5;
+  --ocre: #c8973f;
 
-/* --- Acabado profesional --- */
-body{letter-spacing:.01em;-webkit-font-smoothing:antialiased}
-header{padding:16px 5vw;gap:28px}header a:not(.logo){font-size:13px;letter-spacing:.08em;color:var(--mut);padding:4px 0;border-bottom:2px solid transparent;transition:.2s}header a:not(.logo):hover{color:var(--tx)}header a[aria-current]{color:var(--tx)!important;border-color:var(--o)!important}
-.pad{max-width:1400px;margin:auto;padding:6vh 5vw}h1{font-weight:400;letter-spacing:-.015em}
-.hero{position:relative;height:68%;min-height:360px;overflow:hidden;color:#fff;background:#0f1823}.hero>img,.hero>svg{width:100%;height:100%;object-fit:cover}
-.hero::after,.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(7,12,19,.88),rgba(7,12,19,.35) 35%,transparent 60%)}
-.hero>div{position:absolute;z-index:1;left:5vw;right:5vw;bottom:32px}.hero h1{max-width:14ch;margin-bottom:10px}.hero a{display:inline-block;margin-top:18px;background:var(--o);color:#0f1823;padding:11px 22px;border-radius:2px;text-decoration:none}
-.tools{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end;margin-bottom:28px}.tools input{width:min(340px,100%);background:transparent;border:0;border-bottom:1px solid var(--ln);border-radius:0;padding:10px 0}
-.grid{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:28px}.card{background:none;border:0;border-radius:2px}.card img,.card>svg{aspect-ratio:3/2;transition:transform .5s}.card:hover img{transform:scale(1.035)}.card{overflow:hidden}.card span{position:relative;background:var(--bg);padding:14px 0;color:var(--mut)}.card b{display:block;color:var(--tx);font-weight:400;font-size:1.35rem}.card br{display:none}
-.stage .over{z-index:2;bottom:28px;left:5vw;right:5vw;text-shadow:0 1px 10px rgba(0,0,0,.6)}.stage .pin{z-index:1}.over p{margin:8px 0 14px;max-width:62ch;opacity:.9}
-button,.btn{border-radius:2px;transition:.2s}button:hover{border-color:var(--o)}
-.stage button{background:rgba(10,17,26,.55);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.28);color:#fff;margin-right:6px}.stage button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0f1823}
-input[type=range]{display:block;width:260px;max-width:100%;accent-color:#c8973f;background:none;border:0;padding:8px 0}
-footer{padding:12px 5vw;gap:22px}footer a{border-bottom-width:2px;padding:8px 2px;font-size:14px}footer .next{padding:10px 22px;border:0}
-:focus-visible{outline:2px solid var(--o);outline-offset:3px}
-@media(max-width:700px){header{gap:16px}.logo{letter-spacing:.1em;font-size:0}footer .next{display:none}.over p{display:none}}
+  /* Tema Claro */
+  --bg: #f2f4f5;
+  --card: #ffffff;
+  --card-alt: #e6ecf0;
+  --tx: #0f1823;
+  --mut: #465768;
+  --ac: #2f5d86;       /* Azul acero sobre fondo claro (alto contraste) */
+  --ln: #ccd6df;
+  --header-bg: rgba(242, 244, 245, 0.94);
+  color-scheme: light;
+  box-sizing: border-box;
+  padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    --bg: #0f1823;
+    --card: #162231;
+    --card-alt: #1d2c3f;
+    --tx: #f2f4f5;
+    --mut: #9ab0c4;
+    --ac: #8fb0cc;
+    --ln: #27394c;
+    --header-bg: rgba(15, 24, 35, 0.94);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme=dark] {
+  --bg: #0f1823;
+  --card: #162231;
+  --card-alt: #1d2c3f;
+  --tx: #f2f4f5;
+  --mut: #9ab0c4;
+  --ac: #8fb0cc;
+  --ln: #27394c;
+  --header-bg: rgba(15, 24, 35, 0.94);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--tx);
+  font: 400 15px/1.55 'Jost', Arial, sans-serif;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tipografía Oficial: Títulos y Marca en MAYÚSCULAS con espaciado amplio */
+h1, h2, h3, .brand-caps {
+  font-weight: 500;
+  line-height: 1.14;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+h1 { font-size: clamp(1.65rem, 3.8vw, 3.1rem); font-weight: 400; }
+h2 { font-size: clamp(1.1rem, 2vw, 1.45rem); margin-bottom: 12px; }
+h3 { font-size: 0.92rem; }
+
+/* ==========================================================================
+   HEADER Y MONOGRAMA MJ (SIN RECORTES: viewBox="-62 -54 124 120")
+   ========================================================================== */
+header {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+  padding: 12px 4vw;
+  border-bottom: 1px solid var(--ln);
+  background: var(--header-bg);
+  backdrop-filter: blur(12px);
+  z-index: 40;
+}
+header a { color: inherit; text-decoration: none; }
+.logo {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  margin-right: auto;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  font-size: 14px;
+}
+.logo svg { display: block; flex-shrink: 0; overflow: visible; }
+.logo-sub {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--ac);
+  font-weight: 400;
+  margin-top: 1px;
+}
+header a:not(.logo) {
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--mut);
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+header a:not(.logo):hover,
+header a[aria-current]:not(.logo) {
+  color: var(--tx);
+  border-color: var(--ocre);
+}
+#tema {
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 7px 13px;
+  border-radius: 3px;
+  background: var(--card);
+  border: 1px solid var(--ln);
+  color: var(--tx);
+}
+
+/* ==========================================================================
+   CONTENEDOR PRINCIPAL Y BOTONES
+   ========================================================================== */
+main {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+  animation: fadeIn 0.28s ease-out;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  main, .sync-layer, .pin { animation: none !important; transition: none !important; }
+}
+
+button, .btn, input, textarea, select {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 1px solid var(--ln);
+  border-radius: 3px;
+  padding: 8px 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+button:hover, .btn:hover { border-color: var(--ocre); }
+button[aria-pressed=true] {
+  background: var(--acero);
+  color: var(--hueso);
+  border-color: var(--acero);
+}
+.main-btn {
+  background: var(--ocre);
+  color: var(--noche);
+  border: 1px solid var(--ocre);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 12.5px;
+}
+.main-btn:hover { background: #d6a54c; border-color: #d6a54c; color: var(--noche); }
+.ghost-btn {
+  background: transparent;
+  border: 1px solid var(--ln);
+  color: var(--tx);
+  font-size: 12.5px;
+}
+input, textarea, select { width: 100%; padding: 10px 12px; cursor: text; }
+select { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ocre); outline-offset: 2px; }
+
+.pad { max-width: 1420px; margin: 0 auto; padding: 5vh 4vw; }
+
+/* ==========================================================================
+   MOTOR VISUAL DÍA / ATARDECER / NOCHE 100% SINCRONIZADO (MISMO ENCUADRE)
+   ========================================================================== */
+.viewer-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  background: var(--noche);
+  color: var(--hueso);
+  overflow: hidden;
+  user-select: none;
+}
+.frame-stack {
+  position: absolute;
+  inset: 0;
+  background: var(--noche);
+  overflow: hidden;
+}
+.frame-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.frame-layer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Capa Atardecer (Golden Hour sobre el mismo encuadre) */
+.dusk-tint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 72% 28%, rgba(255, 168, 76, 0.34), transparent 58%),
+    linear-gradient(180deg, rgba(66, 44, 78, 0.38) 0%, rgba(196, 108, 45, 0.26) 55%, rgba(15, 24, 35, 0.48) 100%);
+  mix-blend-mode: soft-light;
+  opacity: 0;
+  transition: opacity 0.18s linear;
+}
+
+/* Capa Noche (Render nocturno real O Shader Arquitectónico Nocturno sobre misma foto) */
+.night-composite {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0;
+}
+/* Cuando no hay foto nocturna separada, procesa el MISMO encuadre con el shader SVG */
+.night-composite.is-procedural .night-base {
+  filter: url(#mj-night-shader);
+}
+/* Realce selectivo cálido 2700K en luminarias, cielorrasos y ventanas iluminadas */
+.night-warm-glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: url(#mj-warm-lights);
+  mix-blend-mode: screen;
+  opacity: 0.78;
+}
+/* Viñeta atmosférica Azul Noche (#091322) */
+.night-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 52% 54%, rgba(255, 179, 87, 0.10) 0%, rgba(9, 19, 34, 0.46) 68%, rgba(6, 12, 22, 0.78) 100%),
+    linear-gradient(180deg, rgba(7, 15, 28, 0.52) 0%, transparent 40%, rgba(7, 14, 25, 0.62) 100%);
+}
+
+/* Cortina Divisoria Interactiva ◄ DÍA | NOCHE ► */
+.split-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--ocre);
+  z-index: 6;
+  pointer-events: none;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.85);
+}
+.split-knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--ocre);
+  color: var(--noche);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  padding: 6px 12px;
+  border-radius: 99px;
+  white-space: nowrap;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6);
+  pointer-events: auto;
+  cursor: ew-resize;
+}
+.split-badge {
+  position: absolute;
+  top: 70px;
+  z-index: 5;
+  background: rgba(15, 24, 35, 0.82);
+  backdrop-filter: blur(8px);
+  color: var(--hueso);
+  border: 1px solid rgba(242, 244, 245, 0.22);
+  padding: 4px 10px;
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  pointer-events: none;
+}
+.split-badge.left { left: 4vw; border-left: 3px solid var(--claro); }
+.split-badge.right { right: 4vw; border-right: 3px solid var(--ocre); }
+
+/* Scrims para lectura nítida */
+.stage-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgba(15, 24, 35, 0.92) 0%, rgba(15, 24, 35, 0.42) 30%, transparent 56%),
+    linear-gradient(to bottom, rgba(15, 24, 35, 0.62) 0%, transparent 22%);
+}
+
+/* HUD Superior e Inferior del Visor */
+.stage-top {
+  position: absolute;
+  top: 16px;
+  left: 4vw;
+  right: 4vw;
+  z-index: 7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+.stage-top > * { pointer-events: auto; }
+.pill-info {
+  background: rgba(15, 24, 35, 0.80);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(242, 244, 245, 0.2);
+  border-left: 3px solid var(--ocre);
+  color: var(--hueso);
+  padding: 6px 13px;
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 3px;
+}
+.stage-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+.glass-btn {
+  background: rgba(15, 24, 35, 0.76);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(242, 244, 245, 0.26);
+  color: var(--hueso);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 7px 12px;
+  border-radius: 3px;
+}
+.glass-btn:hover { border-color: var(--ocre); color: #fff; }
+.glass-btn[aria-pressed=true] {
+  background: var(--ocre);
+  border-color: var(--ocre);
+  color: var(--noche);
+  font-weight: 600;
+}
+
+.stage-bottom {
+  position: absolute;
+  bottom: 20px;
+  left: 4vw;
+  right: 4vw;
+  z-index: 7;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  pointer-events: none;
+}
+.stage-bottom > * { pointer-events: auto; }
+.over-info { max-width: 650px; }
+.over-info h1 {
+  font-size: clamp(1.4rem, 2.8vw, 2.35rem);
+  color: var(--hueso);
+  margin-bottom: 5px;
+}
+.over-info p {
+  color: rgba(242, 244, 245, 0.88);
+  font-size: 14px;
+  max-width: 58ch;
+  margin-bottom: 10px;
+}
+.btn-row { display: flex; flex-wrap: wrap; gap: 7px; }
+
+/* Control Atmosférico Dual (Presets Día/Atardecer/Noche + Deslizador) */
+.atmo-panel {
+  background: rgba(15, 24, 35, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(242, 244, 245, 0.22);
+  border-radius: 4px;
+  padding: 10px 14px;
+  min-width: 275px;
+}
+.atmo-presets {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 7px;
+}
+.atmo-presets button {
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(242, 244, 245, 0.08);
+  border: 1px solid rgba(242, 244, 245, 0.18);
+  color: var(--hueso);
+}
+.atmo-presets button[aria-pressed=true] {
+  background: var(--ocre);
+  border-color: var(--ocre);
+  color: var(--noche);
+  font-weight: 600;
+}
+input[type=range] {
+  display: block;
+  width: 100%;
+  accent-color: var(--ocre);
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   HERO DE INICIO + TIRA DE CAPÍTULOS / VISTAS 3D
+   ========================================================================== */
+.hero-wrap {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: calc(100vh - 135px);
+  min-height: 550px;
+  max-height: 860px;
+  background: var(--noche);
+}
+.filmstrip {
+  display: flex;
+  gap: 10px;
+  padding: 11px 4vw;
+  background: #0b121b;
+  border-top: 1px solid #223244;
+  overflow-x: auto;
+  align-items: center;
+  z-index: 8;
+}
+.thumb-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px 6px 6px;
+  background: rgba(22, 34, 49, 0.9);
+  border: 1px solid #293c52;
+  border-radius: 3px;
+  color: var(--hueso);
+  flex-shrink: 0;
+  text-align: left;
+}
+.thumb-btn img {
+  width: 58px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.thumb-btn small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--claro);
+}
+.thumb-btn b {
+  display: block;
+  font-weight: 500;
+  font-size: 12.5px;
+  color: var(--hueso);
+}
+.thumb-btn[aria-pressed=true] {
+  background: var(--acero);
+  border-color: var(--ocre);
+  box-shadow: inset 0 -2px 0 var(--ocre);
+}
+
+/* ==========================================================================
+   CATÁLOGO DE PROYECTOS EN INICIO
+   ========================================================================== */
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ln);
+}
+.tools input { width: min(350px, 100%); }
+.grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+}
+.card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--ln);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.25s, transform 0.2s;
+}
+.card:hover { border-color: var(--ocre); transform: translateY(-2px); }
+.card-media {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--noche);
+}
+.card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.card:hover .card-media img { transform: scale(1.035); }
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(15, 24, 35, 0.86);
+  color: var(--hueso);
+  border-left: 3px solid var(--ocre);
+  padding: 4px 10px;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.card-body { padding: 16px 18px 18px; }
+.card-body b {
+  display: block;
+  font-size: 1.12rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tx);
+  margin-bottom: 4px;
+}
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--mut);
+}
+.card-link { color: var(--ac); font-weight: 500; font-size: 12.5px; }
+
+/* ==========================================================================
+   PINES INTERACTIVOS
+   ========================================================================== */
+.pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--hueso);
+  background: var(--ocre);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.65);
+  z-index: 6;
+  animation: pulsoPin 2s infinite;
+}
+.pin::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: var(--noche);
+}
+.pin span {
+  position: absolute;
+  left: 50%;
+  bottom: 34px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: rgba(15, 24, 35, 0.94);
+  color: var(--hueso);
+  border: 1px solid var(--ocre);
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.pin:hover span, .pin:focus-visible span, .pin.show-label span { opacity: 1; }
+@keyframes pulsoPin {
+  0% { outline: 2px solid rgba(200, 151, 63, 0.85); outline-offset: 0; }
+  100% { outline: 2px solid rgba(200, 151, 63, 0); outline-offset: 15px; }
+}
+
+/* ==========================================================================
+   VISTAS 3D, PLANOS Y RECORRIDO
+   ========================================================================== */
+.views3d-wrap {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: 100%;
+  background: var(--noche);
+}
+.plan-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.plan-card {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  background: var(--noche);
+  border: 1px solid var(--ln);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.plan-card > img, .plan-card > svg { display: block; width: 100%; height: auto; }
+.plan-legend {
+  max-width: 980px;
+  margin: 12px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--mut);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 295px;
+  height: 100%;
+}
+.side {
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  background: var(--card);
+  border-left: 1px solid var(--ln);
+}
+.side-title {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mut);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--ln);
+}
+.room-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--ln);
+  border-radius: 3px;
+}
+.room-item img { width: 58px; height: 44px; object-fit: cover; border-radius: 2px; flex-shrink: 0; }
+.room-item small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ac);
+}
+.room-item[aria-pressed=true] small { color: var(--claro); }
+.room-item span { display: block; font-size: 13px; font-weight: 500; line-height: 1.25; }
+
+/* Carpeta Documental */
+.doc-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--card);
+  border: 1px solid var(--ln);
+  border-radius: 4px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+.doc-card:hover { border-color: var(--ocre); }
+.doc-preview {
+  aspect-ratio: 16 / 10;
+  background: var(--noche);
+  display: grid;
+  place-items: center;
+  color: var(--claro);
+  font-size: 12.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+.doc-preview img { width: 100%; height: 100%; object-fit: cover; }
+.doc-info { padding: 14px 16px; }
+.doc-info b { display: block; font-weight: 500; margin-bottom: 3px; }
+.doc-info small { color: var(--mut); font-size: 12.5px; }
+
+/* ==========================================================================
+   CONTACTO Y CONSTRUCTOR DE PARES DÍA/NOCHE EN "MI PANEL" (#subir)
+   ========================================================================== */
+.contacto {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  min-height: 100%;
+  align-items: stretch;
+}
+.retrato {
+  background: var(--noche);
+  color: var(--hueso);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 54px 28px;
+  text-align: center;
+}
+.foto {
+  width: min(300px, 76%);
+  aspect-ratio: 4 / 5;
+  background: #162231;
+  color: var(--hueso);
+  border-radius: 999px 999px 4px 4px;
+  outline: 1px solid var(--ocre);
+  outline-offset: 12px;
+  margin-bottom: 32px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+.foto img { width: 100%; height: 100%; object-fit: cover; }
+.retrato h2 { margin: 0; color: var(--hueso); letter-spacing: 0.22em; }
+.retrato p { color: var(--claro); letter-spacing: 0.16em; text-transform: uppercase; font-size: 11.5px; margin-top: 6px; }
+.habla { padding: 6vh 6vw; align-self: center; max-width: 720px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+.chips button { border-radius: 99px; font-size: 13px; }
+.wa {
+  background: var(--ocre);
+  color: var(--noche);
+  border: 0;
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.dato {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--ln);
+  color: inherit;
+  text-decoration: none;
+}
+.dato:first-of-type { margin-top: 22px; border-top: 1px solid var(--ln); }
+.dato small { text-transform: uppercase; letter-spacing: 0.12em; color: var(--mut); font-size: 11.5px; }
+.dato b { font-weight: 500; color: var(--ac); }
+
+/* Panel del Arquitecto (#subir) */
+.panel { max-width: 1060px; margin: 0 auto; padding: 4.5vh 20px; }
+.ph { margin-bottom: 24px; }
+.ph p { color: var(--mut); margin-top: 6px; }
+.panel section {
+  background: var(--card);
+  border: 1px solid var(--ln);
+  border-radius: 5px;
+  padding: 24px;
+  margin-bottom: 22px;
+}
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 14px;
+  margin: 14px 0;
+}
+.ancho { grid-column: 1 / -1; }
+.field-label {
+  display: block;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--mut);
+  margin-bottom: 5px;
+}
+.drop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 126px;
+  padding: 14px;
+  text-align: center;
+  background: var(--bg);
+  border: 2px dashed var(--ln);
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+.drop:hover, .drop:focus-within { border-color: var(--ocre); }
+.drop input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; z-index: 1; }
+.drop b { font-size: 13.5px; font-weight: 500; }
+.drop small { font-size: 12px; color: var(--mut); }
+.batch-zone {
+  background: var(--card-alt);
+  border: 2px dashed var(--acero);
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  position: relative;
+  text-align: center;
+}
+.batch-zone input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.batch-zone b { color: var(--ac); display: block; font-size: 13.5px; margin-bottom: 3px; }
+.batch-zone small { color: var(--mut); font-size: 12.5px; }
+
+/* Tarjetas del Constructor de Pares (Día + Noche por cada vista o ambiente) */
+.builder-list { display: flex; flex-direction: column; gap: 14px; margin-top: 12px; }
+.pair-card {
+  background: var(--bg);
+  border: 1px solid var(--ln);
+  border-left: 4px solid var(--acero);
+  border-radius: 4px;
+  padding: 16px;
+}
+.pair-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.pair-top strong {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ac);
+}
+.pair-actions { display: flex; gap: 6px; }
+.pair-actions button { padding: 4px 9px; font-size: 12px; }
+.pair-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+.mini-slot {
+  position: relative;
+  border: 1px dashed var(--ln);
+  background: var(--card);
+  border-radius: 4px;
+  min-height: 118px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  text-align: center;
+  overflow: hidden;
+}
+.mini-slot input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; z-index: 2; }
+.mini-slot img {
+  width: 100%;
+  height: 82px;
+  object-fit: cover;
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+.mini-slot span { font-size: 11.5px; font-weight: 500; }
+.mini-slot small { font-size: 10.5px; color: var(--mut); }
+
+.preview-box {
+  margin-top: 14px;
+  height: 280px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--ln);
+}
+.proj-manage-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--ln);
+  background: var(--bg);
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   FOOTER Y LIGHTBOX
+   ========================================================================== */
+footer {
+  display: flex;
+  gap: 22px;
+  padding: 10px 4vw;
+  border-top: 1px solid var(--ln);
+  background: var(--card);
+  overflow-x: auto;
+  align-items: center;
+  z-index: 30;
+}
+footer:empty { display: none; }
+footer a {
+  color: var(--mut);
+  text-decoration: none;
+  padding: 7px 2px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+footer a[aria-current] {
+  color: var(--tx);
+  border-color: var(--ocre);
+  font-weight: 500;
+}
+footer .next {
+  margin-left: auto;
+  background: var(--ocre);
+  color: var(--noche);
+  border: 0;
+  border-radius: 3px;
+  padding: 9px 18px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(10, 16, 24, 0.96);
+  display: flex;
+  flex-direction: column;
+}
+.lightbox-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 4vw;
+  border-bottom: 1px solid #223244;
+  color: var(--hueso);
+}
+.lightbox-stage { flex: 1; min-height: 0; position: relative; }
+
+@media (max-width: 880px) {
+  header { gap: 14px; flex-wrap: wrap; }
+  .logo-text { display: none; }
+  .split { grid-template-columns: 1fr; grid-template-rows: minmax(400px, 1fr) auto; }
+  .side { flex-direction: row; border-left: 0; border-top: 1px solid var(--ln); }
+  .side-title { display: none; }
+  .room-item { min-width: 205px; }
+  .contacto { grid-template-columns: 1fr; }
+  .pair-grid { grid-template-columns: 1fr; }
+  footer .next { display: none; }
+}
+@media (max-width: 560px) {
+  .over-info p { display: none; }
+  .atmo-panel { width: 100%; }
+}
+.flota{position:fixed;right:14px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:20;background:#c8973f;color:#0f1823;padding:12px 18px;border-radius:99px;font-weight:600;text-decoration:none;box-shadow:0 4px 18px #0006}
+.flota[hidden]{display:none}
+.ico,header a:not(.logo)::before,#tema::before,.flota::before{content:"";display:inline-block;width:20px;height:20px;background:currentColor;vertical-align:-4px;margin-right:8px;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;flex:none}.i-proy{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M3%2021V9a4.5%204.5%200%200%201%209%200v12M12%209a4.5%204.5%200%200%201%209%200v12M1%2021h22%27/%3E%3C/svg%3E")}.i-yo{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2022V10a8%208%200%200%201%2016%200v12M8%2022v-2a4%204%200%200%201%208%200v2M12%208a3%203%200%201%200%20.1%200%27/%3E%3C/svg%3E")}.i-panel{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M3%2011V7a4%204%200%200%201%208%200v4zM13%2011V7a4%204%200%200%201%208%200v4zM3%2021v-4a4%204%200%200%201%208%200v4zM13%2021v-4a4%204%200%200%201%208%200v4z%27/%3E%3C/svg%3E")}.i-sol{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M5%2018a7%207%200%200%201%2014%200M2%2022h20M12%203v4M4%208l3%203M20%208l-3%203%27/%3E%3C/svg%3E")}.i-puerta{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M6%2022V9a6%206%200%200%201%2012%200v13M2%2022h20M14%2015h2%27/%3E%3C/svg%3E")}.i-plano{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M3%203h18v18H3zM12%203v9H3M12%2016a5%205%200%200%201%205%205%27/%3E%3C/svg%3E")}.i-datos{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2022V10a8%208%200%200%201%2016%200v12zM8%2012h8M8%2016h8%27/%3E%3C/svg%3E")}.i-tema{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M12%203a9%209%200%201%200%20.1%200M12%203v18M15%206v12M18%208v8%27/%3E%3C/svg%3E")}.i-chat{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2020l2-5a8%208%200%201%201%203%203z%27/%3E%3C/svg%3E")}header a[href="#inicio"]:not(.logo){--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M3%2021V9a4.5%204.5%200%200%201%209%200v12M12%209a4.5%204.5%200%200%201%209%200v12M1%2021h22%27/%3E%3C/svg%3E")}header a[href="#contacto"]{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2022V10a8%208%200%200%201%2016%200v12M8%2022v-2a4%204%200%200%201%208%200v2M12%208a3%203%200%201%200%20.1%200%27/%3E%3C/svg%3E")}#nsub{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M3%2011V7a4%204%200%200%201%208%200v4zM13%2011V7a4%204%200%200%201%208%200v4zM3%2021v-4a4%204%200%200%201%208%200v4zM13%2021v-4a4%204%200%200%201%208%200v4z%27/%3E%3C/svg%3E")}#tema{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M12%203a9%209%200%201%200%20.1%200M12%203v18M15%206v12M18%208v8%27/%3E%3C/svg%3E")}.flota{--i:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2020l2-5a8%208%200%201%201%203%203z%27/%3E%3C/svg%3E")}
+.panel.dash{max-width:1200px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:0 28px;align-content:start;align-items:start;padding:24px 3vw 80px}
+.dash>*{grid-column:2}
+.dash>.cabeza{grid-column:1/-1;position:relative;overflow:hidden;background:#0f1823;color:#f2f4f5;padding:44px 36px;margin-bottom:28px;border-radius:6px}
+.cabeza h1{text-transform:uppercase;letter-spacing:.2em;font-size:clamp(1.8rem,4vw,3rem)}.cabeza p{opacity:.75;margin-top:8px}
+.cabeza::before,.cabeza::after{content:"";position:absolute;bottom:-20px;width:120px;height:150px;border:18px solid #2f5d86;border-bottom:0;border-radius:99px 99px 0 0;right:142px}.cabeza::after{right:40px;border-color:#c8973f}
+.dash>.lado{grid-column:1;grid-row:2/span 40;position:sticky;top:12px;display:flex;flex-direction:column;gap:6px}
+.lado button{display:flex;align-items:center;text-align:left;background:none;border:0;border-left:3px solid var(--ln);border-radius:0;padding:12px 14px;font-size:13.5px}.lado button:hover{border-color:var(--o);background:var(--card)}
+.dash section{background:var(--card);border:0;border-top:3px solid var(--ac);border-radius:4px;padding:30px;margin-bottom:22px;scroll-margin-top:12px}
+.dash section h2{display:flex;align-items:center;gap:14px;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase}
+.dash h2 .ico{width:26px;height:26px;margin:0;background:#c8973f;outline:0}.dash h2 b{display:grid;place-items:end center;width:48px;height:56px;padding-bottom:12px;background:#0f1823;border-radius:99px 99px 2px 2px;flex:none}
+.dash input:not([type=file]),.dash textarea,.dash select{background:transparent;border:0;border-bottom:2px solid var(--ln);border-radius:0;padding-left:2px}.dash input:focus,.dash textarea:focus{border-color:var(--o);outline:0}
+.dash .drop{background:var(--bg);border:1px solid var(--ln);min-height:200px}.dash .drop::before{content:"";width:34px;height:34px;background:var(--ac);mask:var(--d) center/contain no-repeat;-webkit-mask:var(--d) center/contain no-repeat}
+.dash .drop{--d:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.2%27%3E%3Cpath%20d%3D%27M4%2022V10a8%208%200%200%201%2016%200v12M8%2022v-2a4%204%200%200%201%208%200v2M12%208a3%203%200%201%200%20.1%200%27/%3E%3C/svg%3E")}.dash .pair-card,.dash .proj-manage-row{border-radius:4px;border:1px solid var(--ln);border-left:4px solid var(--o)}
+@media(max-width:820px){.panel.dash{grid-template-columns:minmax(0,1fr)}.dash>*,.dash>.cabeza{grid-column:1}.dash>.lado{grid-row:auto;position:static;flex-direction:row;overflow-x:auto;margin-bottom:14px}.lado button{flex:none}.cabeza::before,.cabeza::after{opacity:.35}header a:not(.logo)::before{margin-right:4px;width:16px;height:16px}}
+
+/* Reloj solar en arco */
+.atmo-panel{background:rgba(15,24,35,.72);border:0;border-radius:150px 150px 10px 10px;padding:26px 24px 14px;min-width:0;width:276px;box-shadow:0 18px 40px #0007}
+.arco-sol{--a:calc(var(--v,0) * 1.8deg);position:relative;width:208px;height:104px;margin:0 auto 14px}
+.arco-sol::before{content:"";position:absolute;inset:0;border:2px solid transparent;border-bottom:0;border-radius:104px 104px 0 0;background:linear-gradient(90deg,#f2f4f5,#c8973f 50%,#2f5d86) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.arco-sol::after{content:"";position:absolute;left:-12px;right:-12px;bottom:0;height:1px;background:#f2f4f555}
+.arco-sol i{position:absolute;width:26px;height:26px;border-radius:50%;left:calc(104px - cos(var(--a)) * 103px - 13px);bottom:calc(sin(var(--a)) * 103px - 13px);background:#c8973f;box-shadow:0 0 0 6px #c8973f33,0 0 24px #c8973f;transition:left .25s,bottom .25s,background .25s;z-index:1}
+.arco-sol input[type=range]{position:absolute;inset:-14px 0 -14px;width:100%;height:calc(100% + 28px);opacity:0;cursor:ew-resize;z-index:2}.arco-sol input:focus,.arco-sol input:focus-visible{outline:none}.arco-sol:has(input:focus-visible) i{outline:2px solid #f2f4f5;outline-offset:8px}
+.atmo-presets{margin:0;gap:0}.atmo-presets button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;text-transform:none;letter-spacing:.04em;font-size:13px;padding:8px 2px;color:#f2f4f5}
+.atmo-presets button[aria-pressed=true]{background:none;color:#f2f4f5;border-color:#c8973f}
+/* Aire entre apartados */
+.filmstrip{gap:18px;padding:20px 4vw 18px;border:0}.thumb-btn{flex-direction:column;align-items:center;gap:8px;width:132px;padding:0 0 8px;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;text-align:center}
+.thumb-btn img{width:92px;height:78px;border-radius:46px 46px 4px 4px;opacity:.65}.thumb-btn small{display:none}.thumb-btn b{font-size:12px;line-height:1.3}
+.thumb-btn[aria-pressed=true]{background:none;box-shadow:none;border-color:#c8973f}.thumb-btn[aria-pressed=true] img{opacity:1;outline:1px solid #c8973f;outline-offset:4px}.thumb-btn:first-child{margin-left:auto}.thumb-btn:last-child{margin-right:auto}
+footer{padding:18px 4vw;gap:38px}.stage-bottom{bottom:32px;gap:28px}.stage-top{top:24px}.over-info h1{margin-bottom:12px}.over-info p{margin-bottom:20px}.btn-row{gap:14px}
+.hero-wrap{max-height:none;height:auto;min-height:calc(100vh - 80px);grid-template-rows:minmax(540px,1fr) auto}
+.dash section{margin-bottom:48px;padding:40px}.campos{gap:28px}
+@media(max-width:700px){.atmo-panel{width:100%;border-radius:120px 120px 10px 10px}.dash section{padding:24px}footer{gap:24px}}
+#primero{width:100%;padding:12px 2px;margin:16px 0;font:inherit;color:inherit;background:var(--card);border:0;border-bottom:2px solid var(--ln)}
+footer .next[href^="#p-"]{display:none}.hero-wrap{grid-template-rows:1fr;min-height:calc(100vh - 80px)}
+
+/* Historia */
+.con-historia{height:100%}.con-historia>:first-child{height:100%;min-height:520px}.historia{max-width:760px;margin:0 auto;padding:72px 24px 96px;text-align:center}.historia p{font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.7;margin-top:22px}
+.historia::before{content:"";display:block;width:54px;height:62px;margin:0 auto 22px;border:8px solid #c8973f;border-bottom:0;border-radius:99px 99px 0 0}
+/* Todos los dispositivos */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{height:100vh;height:100dvh;overflow-x:hidden}img,video{max-width:100%}button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+header{padding-left:max(4vw,env(safe-area-inset-left));padding-right:max(4vw,env(safe-area-inset-right))}footer{padding-bottom:max(14px,env(safe-area-inset-bottom));scrollbar-width:none}footer a{flex:none}
+.hero-wrap{min-height:calc(100dvh - 80px)}
+@media(pointer:coarse){button,.btn,footer a,header a{min-height:44px}header a,footer a{display:inline-flex;align-items:center}.pin{width:40px;height:40px}}
+@media(max-width:1100px){.atmo-panel{zoom:.82}header{gap:18px}}
+@media(max-width:700px),(max-height:560px){
+header{flex-wrap:wrap;gap:4px 18px;padding-top:max(8px,env(safe-area-inset-top));padding-bottom:6px}header .logo{margin-right:auto}header #tema{order:1;font-size:0;padding:8px 12px}#tema::before{margin:0}header a:not(.logo){order:2;font-size:12px}.logo-sub{display:none}
+input,textarea,select{font-size:16px!important}
+.atmo-panel{zoom:1;width:100%;padding:4px;border-radius:8px;box-shadow:none}.arco-sol{display:none}
+.stage-bottom{left:14px;right:14px;bottom:14px;gap:12px;flex-direction:column;align-items:stretch}.stage-top{top:10px;left:10px;right:10px}.over-info h1{font-size:1.5rem;letter-spacing:.08em}.over-info p,.pill-info{display:none}
+.filmstrip{justify-content:flex-start;gap:10px;padding:12px}.thumb-btn{width:104px}.thumb-btn:first-child,.thumb-btn:last-child{margin:0}.thumb-btn img{width:70px;height:60px}
+footer{gap:20px;padding-top:8px}.grid{grid-template-columns:1fr}.historia{padding:44px 20px 64px}.flota{font-size:0;padding:14px}.flota::before{margin:0}.dash>.cabeza{padding:26px 20px}}
+@media(max-height:560px) and (orientation:landscape){.over-info h1{font-size:1.2rem}.over-info .btn-row{display:none}.stage-bottom{flex-direction:row;justify-content:space-between;align-items:flex-end}.atmo-panel{width:auto}.con-historia>:first-child,.hero-wrap{min-height:340px}}
 </style>
 </head>
 <body>
-<header><a class="logo" href="#inicio"><svg width="36" height="36" viewBox="-55 -48 110 110" fill="none" stroke-width="15" aria-hidden="true"><g transform="translate(0,-.5)"><path d="M-45 47.5V-10A22.5 22.5 0 0 1 0-10V8M0-10A22.5 22.5 0 0 1 45-10" stroke="currentColor"/><path d="M45-10.6V25A22.5 22.5 0 0 1 0 25" stroke="#c8973f"/></g></svg>MARCOS JIMENEZ</a><a href="#inicio">Proyectos</a><a href="#contacto">Contacto</a><a href="#subir" id="nsub">Subir</a><button id="tema" type="button"></button></header><main id="m"></main><footer id="f"></footer>
+
+<!-- SHADERS SVG ARQUITECTÓNICOS PARA NOCHE PROCEDURAL SOBRE EL MISMO ENCUADRE (100% ALINEADO PÍXEL A PÍXEL) -->
+<svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+  <defs>
+    <!-- Transforma cualquier render diurno en atmósfera nocturna azul profundo preservando detalle arquitectónico -->
+    <filter id="mj-night-shader" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="
+        0.26 0.08 0.06 0 -0.03
+        0.06 0.34 0.14 0 -0.02
+        0.10 0.18 0.62 0  0.04
+        0    0    0    1  0"/>
+      <feComponentTransfer>
+        <feFuncR type="gamma" amplitude="1.05" exponent="1.22" offset="0"/>
+        <feFuncG type="gamma" amplitude="1.05" exponent="1.18" offset="0"/>
+        <feFuncB type="gamma" amplitude="1.12" exponent="1.04" offset="0"/>
+      </feComponentTransfer>
+    </filter>
+    <!-- Aísla únicamente altas luces (ventanas, spots, reflejos en agua) y las tiñe a cálido 2700K (#FFB357) -->
+    <filter id="mj-warm-lights" color-interpolation-filters="sRGB">
+      <feColorMatrix type="luminanceToAlpha"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0 0 0 0 0.05 0.22 0.58 0.88 1"/>
+      </feComponentTransfer>
+      <feColorMatrix type="matrix" values="
+        0 0 0 1.00 0
+        0 0 0 0.70 0
+        0 0 0 0.34 0
+        0 0 0 1.00 0"/>
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+</svg>
+
+<header>
+  <!-- MONOGRAMA OFICIAL MJ CORREGIDO: viewBox="-62 -54 124 120" garantiza margen completo sin recortes -->
+  <a class="logo" href="#inicio" aria-label="MARCOS JIMENEZ Proyectos y obra">
+    <svg width="40" height="39" viewBox="-62 -54 124 120" fill="none" stroke-width="15" stroke-linecap="butt" aria-hidden="true">
+      <path d="M-45 47.5 V-10 A22.5 22.5 0 0 1 0 -10 V8 M0 -10 A22.5 22.5 0 0 1 45 -10" stroke="currentColor"/>
+      <path d="M45 -10 V25 A22.5 22.5 0 0 1 0 25" stroke="#C8973F"/>
+    </svg>
+    <span class="logo-text">
+      MARCOS JIMENEZ
+      <small class="logo-sub">PROYECTOS Y OBRA</small>
+    </span>
+  </a>
+  <a href="#inicio">Proyectos</a>
+  <a href="#contacto">Contacto</a>
+  <a href="#subir" id="nsub">Mi panel</a>
+  <button id="tema" type="button"></button>
+</header>
+
+<main id="m"></main>
+<footer id="f"></footer>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
-// 1) Pega aquí los datos de tu proyecto Supabase (Settings > API). Usa solo la clave "anon public".
-const SUPABASE_URL='';
-const SUPABASE_ANON_KEY='';
-const sb=SUPABASE_URL&&window.supabase?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
-let session=null;
-const $=i=>document.getElementById(i),el=(t,p,...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
-const svg=(h,v='0 0 800 450')=>{const d=el('div');d.innerHTML=`<svg viewBox="${v}" preserveAspectRatio="xMidYMid slice">${h}</svg>`;return d.firstChild};
-const house='<path fill="#7d9ab5" d="M0 0h800v450H0z"/><path fill="#33404a" d="M0 370h800v80H0z"/><path fill="#d9d6cf" d="M250 130h370v110H250z"/><path fill="#a79f92" d="M280 240h320v130H280z"/><path fill="#e8c88a" d="M280 150h90v70h-90zm105 0h90v70h-90zM310 265h130v105H310zm160 0h100v75H470z"/><path fill="#f0eee9" d="M230 120h410v14H230zm30 114h370v12H260z"/>';
-const room=c=>`<path fill="${c}" d="M0 0h800v450H0z"/><path fill="#8a7a68" d="M0 450 180 320H620L800 450Z"/><path fill="#cdd9e2" d="M250 90h300v190H250z"/><path fill="none" stroke="#5d6a74" stroke-width="5" d="M400 90v190M0 0 180 90V320M800 0 620 90V320H180M180 90H620"/><path fill="#33404a" d="M270 300h260v65H270z"/>`;
-// Proyectos de muestra: desaparecen cuando publiques el primero tuyo.
-const DEMOS=[{"id":"mjcasavictor","name":"Casa Víctor","client":"Familia Víctor & Asociados","desc":"Residencia unifamiliar contemporánea de doble altura en hormigón visto, madera tibia y cristal.","day":{"url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Fachada Principal","url":"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1900&q=85"},{"name":"Pórtico y Voladizo","url":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1900&q=85"},{"name":"Terraza, Piscina y BBQ","url":"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Sala Principal y Doble Altura","url":"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85","info":"48.5 m² · Porcelanato piedra gris mate · Cielo suspendido con luz indirecta 2700K · Nogal natural","level":"PLANTA BAJA","x":32,"y":56,"go":[{"t":1,"label":"Ir a Cocina de Autor","x":66,"y":52},{"t":2,"label":"Ir a Comedor y Bar","x":42,"y":62}]},{"name":"Cocina de Autor con Isla","url":"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=2000&q=85","info":"31.0 m² · Piedra sinterizada Calacatta · Herrajes negros satinados · Campana cilíndrica minimalista","level":"PLANTA BAJA","x":58,"y":36,"go":[{"t":2,"label":"Pasar a Comedor y Bar","x":74,"y":56},{"t":0,"label":"Volver a Sala Principal","x":26,"y":54}]},{"name":"Comedor Integrado y Bar","url":"https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=2000&q=85","info":"34.8 m² · Mesa monolítica en mármol travertino · Vitrina retroiluminada para cava · Lámpara escultural","level":"PLANTA BAJA","x":74,"y":60,"go":[{"t":3,"label":"Subir a Dormitorio Master","x":80,"y":44},{"t":1,"label":"Ver Cocina","x":35,"y":50}]},{"name":"Dormitorio Master & Terraza","url":"https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=85","info":"44.2 m² · Cabecero tapizado en lino belga · Paneles acanalados · Iluminación lineal suspendida","level":"PLANTA ALTA","x":68,"y":42,"go":[{"t":4,"label":"Entrar a Baño Spa & Vestidor","x":72,"y":54},{"t":0,"label":"Bajar a Planta Baja","x":24,"y":60}]},{"name":"Baño Spa & Walk-in Closet","url":"https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=2000&q=85","info":"22.4 m² · Ducha lluvia empotrada en bronce cepillado · Espejos retroiluminados · Cuarzo ahumado","level":"PLANTA ALTA","x":38,"y":38,"go":[{"t":3,"label":"Volver a Dormitorio Master","x":34,"y":55}]}]},{"id":"mjpabellonaltiplano","name":"Pabellón Altiplano","client":"Grupo Inmobiliario Altiplano","desc":"Villa minimalista horizontal con patios contemplativos, piedra volcánica y carpintería piso-techo.","day":{"url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Espejo de Agua y Fachada","url":"https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1900&q=85"},{"name":"Volumen en Hormigón","url":"https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Salón Contemplativo al Jardín","url":"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=85","info":"64.0 m² · Hormigón arquitectónico abujardado · Roble ahumado · Cerramientos minimalistas negros","level":"PLANTA BAJA","x":40,"y":52,"go":[{"t":1,"label":"Subir a Master Suite","x":70,"y":48}]},{"name":"Master Suite Panorámica","url":"https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=2000&q=85","info":"52.0 m² · Piso de ingeniería en roble · Texturas minerales orgánicas · Domótica integral DALI","level":"PLANTA ALTA","x":65,"y":45,"go":[{"t":0,"label":"Volver a Salón Principal","x":30,"y":55}]}]},{"id":"mjpenthouseaurea","name":"Penthouse Áurea","client":"Dr. Andrés Mendoza","desc":"Interiorismo ejecutivo de lujo silencioso en piso 28 con carpintería a medida y piedra natural.","day":{"url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=2000&q=85"},"files":[],"facades":[{"name":"Terraza Sky Lounge","url":"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1900&q=85"}],"rooms":[{"name":"Grand Lounge & Barra de Ónix","url":"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85","info":"58.0 m² · Mármol Sahara Noir · Latón envejecido · Paneles acústicos en nogal americano","level":"PLANTA BAJA","x":48,"y":50,"go":[]}]}];
-const ST=[['exterior','Exterior'],['modelo','Modelo 3D'],['planos','Planos'],['recorrido','Recorrido'],['carpeta','Carpeta']];
-let items=[],hour=0,ri=0;
-const src=f=>f.url;
-const all=()=>items.length?items:DEMOS;
-const img=(f,alt)=>el('img',{src:src(f),alt});
-function cover(p){return p.day?img(p.day,p.name):svg(house)}
-function home(){const g=el('div',{className:'grid'}),q=el('input',{placeholder:'Buscar proyecto o cliente',ariaLabel:'Buscar'}),first=all()[0];
-const draw=()=>{g.textContent='';for(const p of all().filter(p=>(p.name+' '+p.client).toLowerCase().includes(q.value.toLowerCase())))g.append(el('a',{className:'card',href:`#p-${p.id}-exterior`},cover(p),el('span',{},el('b',{textContent:p.name}),p.client||'')));if(!g.children.length)g.textContent='No encontramos ese proyecto. Revisa el nombre.'};q.oninput=draw;draw();
-const hero=el('div',{className:'hero'},cover(first),el('div',{},el('h1',{textContent:'Tu proyecto, antes de construirlo'}),el('p',{textContent:'Recorre fachadas, planos y ambientes en un solo lugar.'}),el('a',{href:`#p-${first.id}-exterior`,textContent:'Recorrer '+first.name})));
-return el('div',{},hero,el('div',{className:'pad'},el('div',{className:'tools'},el('h2',{textContent:'Proyectos'}),q),g))}
-function exterior(p){let a=cover(p);const s=el('div',{className:'stage'},a),n=p.night&&img(p.night,'Vista de noche');if(n)s.append(n);
-const light=()=>{const v=hour/100;if(n)n.style.opacity=v;else a.style.filter=`brightness(${1-v*.6}) sepia(${v<.7?v*.6:.1})`};
-const r=el('input',{type:'range',value:hour,ariaLabel:'Hora del día',oninput:e=>{hour=+e.target.value;light()}});light();
-const views=(p.facades||[]).map((f,i)=>el('button',{textContent:f.name,ariaPressed:String(!i),onclick:e=>{a.src=f.url;a.alt=f.name;views.forEach(b=>b.ariaPressed=String(b===e.target))}}));
-s.append(el('div',{className:'over'},el('div',{},el('h1',{textContent:p.name}),el('p',{textContent:p.desc||''}),...views),el('label',{},'Día · atardecer · noche',r)));return s}
-function planos(p){const d=el('div',{className:'pad'},el('h2',{textContent:'Planos'})),R=p.rooms||[],go=i=>{ri=i;location.hash=`p-${p.id}-recorrido`};
-if(p.plan){d.append(el('div',{className:'plan'},img(p.plan,'Plano')));return d}
-const levels=[...new Set(R.filter(x=>x.level).map(x=>x.level))];if(!levels.length){d.append('Este proyecto todavía no tiene plano.');return d}
-d.append(el('p',{textContent:'Esquema de ejemplo. Toca un ambiente para entrar.'}));
-for(const l of levels){const box=el('div',{className:'plan'},svg('<path fill="none" stroke="#8fb0cc" stroke-width="3" d="M5 5h390v250H5zM200 5v160M5 165h390"/>','0 0 400 260'));
-R.forEach((x,i)=>{if(x.level!==l)return;const b=el('button',{className:'pin',textContent:x.name,onclick:()=>go(i)});b.style.left=x.x+'%';b.style.top=x.y+'%';box.append(b)});d.append(el('h2',{textContent:l}),box)}return d}
-function recorrido(p){const R=p.rooms||[];if(!R.length)return el('div',{className:'pad',textContent:'Aún no hay fotos de ambientes.'});
-ri=(ri+R.length)%R.length;const x=R[ri],s=el('div',{className:'stage'},img(x,x.name));const to=i=>{ri=i;render()};
-for(const h of x.go||[]){const b=el('button',{className:'pin',textContent:h.label,onclick:()=>to(h.t)});b.style.left=h.x+'%';b.style.top=h.y+'%';s.append(b)}
-s.append(el('div',{className:'over'},el('div',{},el('h1',{textContent:x.name}),el('p',{textContent:x.info||''}),`Ambiente ${ri+1} de ${R.length}`),el('button',{textContent:'Anterior',onclick:()=>to(ri-1)}),el('button',{textContent:'Siguiente ambiente',onclick:()=>to(ri+1)})));
-const side=el('div',{className:'side'},...R.map((y,i)=>el('button',{textContent:y.name,ariaPressed:String(i===ri),onclick:()=>to(i)})));return el('div',{className:'split'},s,side)}
-function carpeta(p){const g=el('div',{className:'grid'});for(const f of p.files||[]){const a=el('a',{className:'card',href:src(f),target:'_blank',rel:'noopener'});if(f.type.startsWith('image/'))a.append(img(f,''));a.append(el('span',{textContent:f.name}));g.append(a)}
-if(!g.children.length)g.textContent='Cuando haya documentos de tu proyecto, aparecerán aquí.';return el('div',{className:'pad'},el('h2',{textContent:'Carpeta del proyecto'}),g)}
-// Escribe aquí tus datos (WhatsApp solo números, con código de país). Los vacíos no se muestran.
-const CONTACTO={whatsapp:'',correo:'',instagram:''};
-function contacto(){const c=CONTACTO,L=[['WhatsApp',c.whatsapp&&'https://wa.me/'+c.whatsapp],['Correo',c.correo&&'mailto:'+c.correo],['Instagram',c.instagram&&'https://instagram.com/'+c.instagram]].filter(x=>x[1]);
-return el('div',{className:'pad'},el('h1',{textContent:'¿Tienes un proyecto en mente?'}),el('p',{textContent:'Conversemos sobre tu terreno, tus ideas y tus plazos.'}),el('br'),...L.map(([t,h])=>el('a',{className:'btn',href:h,target:'_blank',rel:'noopener',textContent:t})))}
-const form=el('div',{className:'pad'});
-form.innerHTML='<h2>Subir un proyecto</h2><p id="mode">Modo de prueba: se borra al recargar.</p><div class="grid"><label>Nombre<input id="fn"></label><label>Cliente<input id="fc"></label><label>Descripción<textarea id="fd" rows="1"></textarea></label><label>Render de día<input type="file" id="fday" accept="image/*"></label><label>Modelo 3D (.glb)<input type="file" id="fmodel" accept=".glb"></label><label>Render de noche<input type="file" id="fnight" accept="image/*"></label><label>Plano<input type="file" id="fplan" accept="image/*"></label><label>Ambientes (el nombre del archivo es el título)<input type="file" id="frooms" multiple accept="image/*"></label><label>Documentos<input type="file" id="fmore" multiple accept="image/*,video/*,.pdf"></label></div><br><button class="main" id="save">Publicar proyecto</button> <span id="msg" role="status"></span>';
-function render(){const h=location.hash.slice(1).split('-'),m=$('m'),f=$('f');m.textContent='';f.textContent='';
-if(h[0]==='p'){const p=all().find(x=>x.id===h[1]);if(!p){m.append(home());return}const k=Math.max(0,ST.findIndex(s=>s[0]===h[2]));
-m.append([exterior,modelo,planos,recorrido,carpeta][k](p));ST.forEach((s,i)=>{const a=el('a',{href:`#p-${p.id}-${s[0]}`,textContent:s[1]});if(i===k)a.ariaCurrent='step';f.append(a)});
-const n=ST[k+1];f.append(el('a',{className:'next',href:n?`#p-${p.id}-${n[0]}`:'#contacto',textContent:n?'Seguir a '+n[1]:'Conversemos'}))}
-else m.append(h[0]==='subir'?(sb&&!session?login:form):h[0]==='contacto'?contacto():home())}
-const mark=()=>document.querySelectorAll('header a:not(.logo)').forEach(a=>a.ariaCurrent=a.hash===(location.hash||'#inicio')?'page':null);
-addEventListener('hashchange',()=>{mark();$('m').scrollTop=0});mark();
-let last='';addEventListener('hashchange',()=>{const id=location.hash.split('-')[1];if(id!==last){ri=0;hour=0;last=id}const m=$('m');m.style.animation='none';render();m.offsetWidth;m.style.animation=''});
-form.querySelector('#save').onclick=async e=>{const q=i=>form.querySelector('#'+i),msg=q('msg'),b=e.target,name=q('fn').value.trim();if(!name){msg.textContent='Escribe el nombre del proyecto.';return}b.disabled=true;msg.textContent='Subiendo…';
-try{const up=async f=>{const o={name:f.name.replace(/\.\w+$/,''),type:f.type};if(sb){const path=crypto.randomUUID()+'.'+f.name.split('.').pop().toLowerCase(),{error}=await sb.storage.from('proyectos').upload(path,f);if(error)throw error;o.url=sb.storage.from('proyectos').getPublicUrl(path).data.publicUrl}else o.url=URL.createObjectURL(f);return o},one=async i=>q(i).files[0]?up(q(i).files[0]):null,many=async i=>{const a=[];for(const f of q(i).files)a.push(await up(f));return a};
-const p={name,client:q('fc').value.trim(),desc:q('fd').value.trim(),day:await one('fday'),night:await one('fnight'),plan:await one('fplan'),model:await one('fmodel'),rooms:await many('frooms'),files:await many('fmore')},id=Date.now().toString(36);
-if(sb){const {error}=await sb.from('projects').insert({id,data:p});if(error)throw error}items=[{...p,id},...items.filter(x=>x.id!==id)];msg.textContent='';location.hash=`p-${id}-exterior`}
-catch(x){msg.textContent='No se pudo subir: '+x.message}b.disabled=false};
-// --- Acceso del autor y carga de proyectos ---
-const login=el('div',{className:'pad'});
-login.innerHTML='<h2>Acceso del autor</h2><div class="grid"><label>Correo<input id="le" type="email"></label><label>Clave<input id="lp" type="password"></label></div><br><button class="main" id="in">Entrar</button> <span id="lm" role="status"></span>';
-login.querySelector('#in').onclick=async()=>{const {error}=await sb.auth.signInWithPassword({email:login.querySelector('#le').value,password:login.querySelector('#lp').value});login.querySelector('#lm').textContent=error?'Correo o clave incorrectos.':''};
-async function load(){const {data,error}=await sb.from('projects').select('*').order('created_at',{ascending:false});if(error){$('m').prepend(el('p',{className:'pad',textContent:'No se pudieron cargar los proyectos.'}));return}items=data.map(r=>({...r.data,id:r.id}));if(location.hash!=='#subir')render()}
-if(sb){form.querySelector('#mode').textContent='Los archivos quedan guardados y son visibles para quien entre a la página.';sb.auth.onAuthStateChange((e,s)=>{session=s;if(location.hash==='#subir')render()});load()}
-// --- Visor 3D ---
-function modelo(p){const box=el('div',{className:'v3d'}),note=el('p',{textContent:'Cargando modelo…'});box.append(note);
-start(p,box,note).catch(()=>note.textContent='No se pudo cargar el visor 3D. Revisa tu conexión y que tu navegador tenga WebGL.');return box}
-async function start(p,box,note){
-const [T,{OrbitControls},{GLTFLoader},{RoomEnvironment}]=await Promise.all([import('three'),import('three/addons/controls/OrbitControls.js'),import('three/addons/loaders/GLTFLoader.js'),import('three/addons/environments/RoomEnvironment.js')]);
-if(!box.isConnected)return;
-const R=new T.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.localClippingEnabled=true;box.prepend(R.domElement);
-const S=new T.Scene(),C=new T.PerspectiveCamera(35,1,.1,500),O=new OrbitControls(C,R.domElement);O.enableDamping=true;O.maxPolarAngle=1.52;O.minDistance=6;O.maxDistance=60;O.autoRotateSpeed=.8;
-const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
-const sun=new T.DirectionalLight(0xffffff,3),sky=new T.HemisphereLight(0xcfe0f0,0x6b6258,.6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0004;Object.assign(sun.shadow.camera,{left:-18,right:18,top:18,bottom:-18});S.add(sun,sky);
-const cut=new T.Plane(new T.Vector3(0,-1,0),50),mat=(color,roughness=.85,o={})=>new T.MeshStandardMaterial({color,roughness,clippingPlanes:[cut],side:T.DoubleSide,envMapIntensity:.35,...o});
-const stucco=mat(0xece7de),stone=mat(0x8d8578,.95),wood=mat(0x8a5a36,.6),dark=mat(0x1c2530,.4),glass=mat(0x8fb0cc,.05,{transparent:true,opacity:.35,metalness:.6,emissive:0xffb45e,emissiveIntensity:0,envMapIntensity:1.2}),water=mat(0x2f7f99,.08,{metalness:.4}),grass=mat(0x6f7f55,1),ocre=mat(0xc8973f,.5);
-const house=new T.Group();S.add(house);
-const add=(geo,m,x,y,z,g=house)=>{const o=new T.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=m!==glass;o.receiveShadow=true;g.add(o);return o},bx=(w,h,d,m,x,y,z,g)=>add(new T.BoxGeometry(w,h,d),m,x,y+h/2,z,g);
-const ground=add(new T.CircleGeometry(19,72),grass,0,0,0,S);ground.rotation.x=-Math.PI/2;ground.castShadow=false;
-function arches(n,w,h,x,y,z){const W=n*w,sh=new T.Shape().moveTo(0,0).lineTo(W,0).lineTo(W,h).lineTo(0,h),r=w*.36,top=h-r-.35;
-for(let i=0;i<n;i++){const c=i*w+w/2;sh.holes.push(new T.Path().moveTo(c-r,.02).lineTo(c-r,top).absarc(c,top,r,Math.PI,0,true).lineTo(c+r,.02))}
-add(new T.ExtrudeGeometry(sh,{depth:.45,bevelEnabled:false,curveSegments:32}),stucco,x,y,z)}
-let lamps=[];
-function demo(){bx(13,.3,9,stone,0,0,0);
-arches(4,2.4,3.4,-5.8,.3,2.6);bx(9.6,3.2,.1,glass,-1,.3,1);for(let i=0;i<9;i++)bx(.06,3.2,.12,dark,-5.6+i*1.15,.3,1.02);
-bx(.4,3.4,6,stucco,-5.6,.3,-.4);bx(9.8,3.4,.4,stucco,-1,.3,-3.2);bx(10.2,.3,6.8,stucco,-1,3.7,-.2);
-bx(6,2.8,4.6,stucco,-2.6,4,-1.2);bx(4.4,1.7,.08,glass,-2.2,4.4,1.14);for(let i=0;i<5;i++)bx(.06,1.7,.12,dark,-4.4+i*1.1,4.4,1.16);bx(6.6,.22,5.2,dark,-2.6,6.8,-1.2);
-for(let i=0;i<16;i++)bx(.1,2.8,.3,wood,.55+i*.17,4,1);
-bx(2.6,4.6,5.4,stone,5,.3,-.8);bx(1,2.4,.1,wood,4.6,.3,1.95);bx(1.3,.1,.5,ocre,4.6,2.8,2.1);
-bx(6.4,.34,2.6,stone,-2.6,0,6);bx(5.8,.06,2,water,-2.6,.34,6);for(let i=0;i<3;i++)bx(2,.1*(3-i),.55,stone,4.6,0,4.75+i*.55);
-for(const [x,z,k] of [[-9,-3,1.3],[-8,4,.9],[9,-4,1.5],[9.5,3,1],[1,-8,1.2]]){bx(.25*k,1.6*k,.25*k,wood,x,0,z);for(const [dx,dy,r] of [[0,2.3,1.1],[.6,1.9,.7],[-.5,2,.75]])add(new T.IcosahedronGeometry(r*k,2),grass,x+dx*k,dy*k,z)}
-for(const x of [-3.8,1,4.6]){const l=new T.PointLight(0xffb45e,0,9,1.6);l.position.set(x,2.9,x>4?2.5:1.7);house.add(l);lamps.push(l)}}
-let H=7.2;
-const home=()=>{C.position.set(17,10,21);O.target.set(0,2.4,0)};home();
-if(p.model){const g=(await new GLTFLoader().loadAsync(p.model.url)).scene,b=new T.Box3().setFromObject(g),z=b.getSize(new T.Vector3()),c=b.getCenter(new T.Vector3()),k=14/Math.max(z.x,z.y,z.z);
-g.scale.setScalar(k);g.position.set(-c.x*k,-b.min.y*k,-c.z*k);g.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;for(const m of [].concat(o.material))m.clippingPlanes=[cut]}});house.add(g);H=z.y*k+.1;note.textContent=''}
-else{demo();note.textContent='Modelo de muestra. Arrastra para girar y usa la rueda para acercar.'}
-const clay=mat(0xe9e6e0,.9);let saved=new Map();
-const toggle=(text,fn)=>{const b=el('button',{textContent:text,ariaPressed:'false',onclick:()=>{const on=b.ariaPressed!=='true';b.ariaPressed=String(on);fn(on)}});return b};
-const view=(text,v,t=2.4)=>el('button',{textContent:text,onclick:()=>{C.position.set(...v);O.target.set(0,t,0)}});
-const range=(text,value,fn)=>el('label',{},text,el('input',{type:'range',value,oninput:e=>fn(+e.target.value)}));
-const day=new T.Color(0xfff4e6),dusk=new T.Color(0xff8a45),moon=new T.Color(0x6f8fc4),skies=[['#cfdde9','#f2f4f5'],['#5f6f92','#f0ab76'],['#070c14','#1b2a3d']];
-function light(v){hour=v;const t=v/100,a=.35+t*2.4,n=Math.max(0,(t-.5)*2),k=skies[t<.34?0:t<.72?1:2];
-sun.position.set(Math.cos(a)*18,Math.max(3,16-t*22+n*18),12);sun.color.copy(t<.6?day.clone().lerp(dusk,t/.6):dusk.clone().lerp(moon,(t-.6)/.4));sun.intensity=3-2.4*n;sky.intensity=.6-.4*n;R.toneMappingExposure=1-.15*n;
-S.environmentIntensity=1-n;glass.emissiveIntensity=n*1.4;lamps.forEach(l=>l.intensity=n*25);box.style.background=`linear-gradient(${k})`;box.classList.toggle('noche',t>=.34)}
-box.append(el('div',{className:'bar'},view('Perspectiva',[17,10,21]),view('Frente',[0,4,27]),view('Planta',[0,34,.1],0),
-toggle('Girar',on=>O.autoRotate=on),toggle('Maqueta',on=>house.traverse(o=>{if(!o.isMesh)return;if(on){saved.set(o,o.material);o.material=clay}else o.material=saved.get(o)})),
-range('Día a noche',hour,light),range('Corte en altura',100,v=>cut.constant=v>99?50:H*v/100)));
-light(hour);
-let w=0,h=0;R.setAnimationLoop(()=>{if(!box.isConnected){R.setAnimationLoop(null);pm.dispose();R.dispose();R.forceContextLoss();return}
-if(w!==box.clientWidth||h!==box.clientHeight){w=box.clientWidth;h=box.clientHeight;R.setSize(w,h);C.aspect=w/h;C.fov=w<h?55:35;C.updateProjectionMatrix()}O.update();R.render(S,C)})}
-// --- Tema claro / oscuro ---
-const isDark=()=>(document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark';
-const label=()=>$('tema').textContent=isDark()?'Modo claro':'Modo oscuro';
-$('tema').onclick=()=>{const t=isDark()?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('tema',t)}catch(e){}label()};label();
+// ============================================================================
+// 1) CONFIGURACIÓN SUPABASE (100% COMPATIBLE CON supabase.sql)
+// Pega aquí SUPABASE_URL y SUPABASE_ANON_KEY (Settings > API > anon public).
+// ============================================================================
+const SUPABASE_URL = '';
+const SUPABASE_ANON_KEY = '';
+const sb = SUPABASE_URL && window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+let session = null;
+
+const $ = i => document.getElementById(i);
+const el = (t, p = {}, ...k) => {
+  const e = Object.assign(document.createElement(t), p);
+  for (const c of k) if (c != null && c !== false) e.append(c);
+  return e;
+};
+const svg = (h, v = '0 0 840 520') => {
+  const d = el('div');
+  d.innerHTML = `<svg viewBox="${v}" preserveAspectRatio="xMidYMid meet">${h}</svg>`;
+  return d.firstChild;
+};
+const preload = urls => urls.filter(Boolean).forEach(u => { const im = new Image(); im.src = u; });
+
+// Monograma SVG reutilizable con geometría exacta del Manual de Marca 2026
+function brandMarkSVG(size = 64, lightOnDark = true) {
+  const d = el('div');
+  d.innerHTML = `<svg width="${size}" height="${Math.round(size * 0.97)}" viewBox="-62 -54 124 120" fill="none" stroke-width="15" stroke-linecap="butt" aria-hidden="true">
+    <path d="M-45 47.5 V-10 A22.5 22.5 0 0 1 0 -10 V8 M0 -10 A22.5 22.5 0 0 1 45 -10" stroke="${lightOnDark ? '#F2F4F5' : '#0F1823'}"/>
+    <path d="M45 -10 V25 A22.5 22.5 0 0 1 0 25" stroke="#C8973F"/>
+  </svg>`;
+  return d.firstChild;
+}
+
+// ============================================================================
+// 2) VISOR SINCRONIZADO DÍA / ATARDECER / NOCHE + CORTINA COMPARADORA
+// Garantiza que Día y Noche muestren SIEMPRE el mismo encuadre exacto.
+// ============================================================================
+function createSyncedDayNightViewer({ initialView, onTimeChange, initialHour = 0, allowCompare = true, compact = false }) {
+  let current = initialView; // { dayUrl, nightUrl (opcional), name, desc }
+  let localHour = initialHour;
+  let compareActive = false;
+  let curtainPct = 50;
+
+  const stage = el('div', { className: 'viewer-stage', style: compact ? 'min-height:260px' : '' });
+  const stack = el('div', { className: 'frame-stack' });
+
+  // 1. Capa Base Diurna
+  const dayImg = el('img', { src: current.dayUrl, alt: current.name || 'Vista de día' });
+  const dayLayer = el('div', { className: 'frame-layer' }, dayImg);
+
+  // 2. Capa Intermedia Atardecer (mismo encuadre)
+  const duskTint = el('div', { className: 'dusk-tint' });
+
+  // 3. Capa Nocturna (usa nightUrl real si fue subida; si no, procesa dayUrl con el shader nocturno MJ)
+  const nightBaseImg = el('img', { className: 'night-base', alt: (current.name || 'Vista') + ' de noche' });
+  const nightWarmImg = el('img', { className: 'night-warm-glow', alt: '' });
+  const nightVignette = el('div', { className: 'night-vignette' });
+  const nightLayer = el('div', { className: 'night-composite' }, nightBaseImg, nightWarmImg, nightVignette);
+
+  // Elementos de la Cortina Comparadora ◄ DÍA | NOCHE ►
+  const badgeDay = el('div', { className: 'split-badge left', textContent: '☀ DÍA', hidden: true });
+  const badgeNight = el('div', { className: 'split-badge right', textContent: '☾ NOCHE', hidden: true });
+  const curtain = el('div', { className: 'split-curtain', hidden: true },
+    el('span', { className: 'split-knob', textContent: '◄ DÍA | NOCHE ►' })
+  );
+
+  stack.append(dayLayer, duskTint, nightLayer);
+  stage.append(stack, el('div', { className: 'stage-scrim' }), badgeDay, badgeNight, curtain);
+
+  function syncSources(viewObj) {
+    current = viewObj;
+    const dUrl = viewObj.dayUrl || viewObj.url || '';
+    const hasDedicatedNight = Boolean(viewObj.nightUrl && viewObj.nightUrl !== dUrl);
+
+    dayImg.src = dUrl;
+    dayImg.alt = viewObj.name || 'Vista arquitectónica';
+
+    if (hasDedicatedNight) {
+      nightLayer.classList.remove('is-procedural');
+      nightBaseImg.src = viewObj.nightUrl;
+      nightWarmImg.style.display = 'none';
+      nightVignette.style.opacity = '0.18';
+    } else {
+      // Mismo archivo exacto procesado con shader nocturno + luces cálidas 2700K
+      nightLayer.classList.add('is-procedural');
+      nightBaseImg.src = dUrl;
+      nightWarmImg.src = dUrl;
+      nightWarmImg.style.display = 'block';
+      nightVignette.style.opacity = '1';
+    }
+    applyAtmosphere();
+  }
+
+  function applyAtmosphere() {
+    if (compareActive) {
+      duskTint.style.opacity = '0';
+      nightLayer.style.opacity = '1';
+      nightLayer.style.clipPath = `inset(0 0 0 ${curtainPct}%)`;
+      curtain.style.left = `${curtainPct}%`;
+      return;
+    }
+    nightLayer.style.clipPath = 'none';
+    const t = Math.max(0, Math.min(100, localHour)) / 100;
+    // Pico dorado en atardecer (t ~ 0.48), fundido completo a noche en t -> 1
+    const duskStrength = Math.max(0, 1 - Math.abs(t - 0.45) / 0.45);
+    const nightStrength = t < 0.25 ? 0 : Math.pow((t - 0.25) / 0.75, 1.15);
+
+    duskTint.style.opacity = (duskStrength * 0.92).toFixed(3);
+    nightLayer.style.opacity = Math.min(1, nightStrength).toFixed(3);
+  }
+
+  // Interacción táctil y mouse para arrastrar la cortina Día | Noche
+  let draggingCurtain = false;
+  const moveCurtainTo = clientX => {
+    const rect = stage.getBoundingClientRect();
+    if (!rect.width) return;
+    curtainPct = Math.max(4, Math.min(96, ((clientX - rect.left) / rect.width) * 100));
+    applyAtmosphere();
+  };
+
+  stage.addEventListener('pointerdown', e => {
+    if (!compareActive) return;
+    if (e.target.closest('button, a, input') && !e.target.classList.contains('split-knob')) return;
+    draggingCurtain = true;
+    stage.setPointerCapture?.(e.pointerId);
+    moveCurtainTo(e.clientX);
+  });
+  stage.addEventListener('pointermove', e => {
+    if (!compareActive || !draggingCurtain) return;
+    moveCurtainTo(e.clientX);
+  });
+  stage.addEventListener('pointerup', () => { draggingCurtain = false; });
+  stage.addEventListener('pointercancel', () => { draggingCurtain = false; });
+
+  // Controles de atmósfera reutilizables
+  const slider = el('input', {
+    type: 'range',
+    min: 0,
+    max: 100,
+    value: localHour,
+    ariaLabel: 'Deslizador Día, Atardecer y Noche'
+  });
+
+  const presetDefs = [
+    ['Día', 0],
+    ['Atardecer', 48],
+    ['Noche', 100]
+  ];
+  const presetBtns = presetDefs.map(([label, val]) => el('button', {
+    type: 'button',
+    textContent: label,
+    onclick: () => setHourValue(val)
+  }));
+
+  function refreshPresetStates() {
+    slider.parentElement?.style.setProperty('--v', localHour);
+    presetBtns[0].ariaPressed = String(!compareActive && localHour < 25);
+    presetBtns[1].ariaPressed = String(!compareActive && localHour >= 25 && localHour < 75);
+    presetBtns[2].ariaPressed = String(!compareActive && localHour >= 75);
+  }
+
+  function setHourValue(val) {
+    if (compareActive) toggleCompare(false);
+    localHour = val;
+    slider.value = val;
+    refreshPresetStates();
+    applyAtmosphere();
+    if (onTimeChange) onTimeChange(val);
+  }
+
+  slider.oninput = e => setHourValue(+e.target.value);
+
+  const compareBtn = false ? el('button', {
+    className: 'glass-btn',
+    type: 'button',
+    ariaPressed: 'false',
+    textContent: 'Comparar Día / Noche',
+    onclick: () => toggleCompare(!compareActive)
+  }) : null;
+
+  function toggleCompare(forceState) {
+    compareActive = forceState;
+    if (compareBtn) compareBtn.ariaPressed = String(compareActive);
+    curtain.hidden = !compareActive;
+    badgeDay.hidden = !compareActive;
+    badgeNight.hidden = !compareActive;
+    refreshPresetStates();
+    applyAtmosphere();
+  }
+
+  const atmoControl = el('div', { className: 'atmo-panel' },
+    el('div', { className: 'arco-sol' }, el('i'), slider),
+    el('div', { className: 'atmo-presets' }, ...presetBtns)
+  );
+
+  syncSources(current);
+  refreshPresetStates();
+
+  return {
+    stage,
+    atmoControl,
+    compareBtn,
+    setView: syncSources,
+    setHour: setHourValue,
+    getCurrentView: () => current,
+    getHour: () => localHour
+  };
+}
+
+// Pantalla completa interactiva conservando el comparador Día / Noche sobre el mismo encuadre
+function openFullscreenViewer(viewObj, titleText, startHour = 0) {
+  const v = createSyncedDayNightViewer({ initialView: viewObj, initialHour: startHour, allowCompare: true });
+  const modal = el('div', { className: 'lightbox', role: 'dialog', ariaModal: 'true' },
+    el('div', { className: 'lightbox-bar' },
+      el('span', { className: 'brand-caps', style: 'font-size:12.5px', textContent: titleText || viewObj.name || 'VISTA EN ALTA DEFINICIÓN' }),
+      el('div', { style: 'display:flex;gap:8px;align-items:center' },
+        v.compareBtn,
+        el('button', { className: 'glass-btn', type: 'button', textContent: 'Cerrar ✕', onclick: () => modal.remove() })
+      )
+    ),
+    el('div', { className: 'lightbox-stage' }, v.stage)
+  );
+  v.stage.append(el('div', { className: 'stage-bottom', style: 'justify-content:flex-end' }, v.atmoControl));
+  const onEsc = e => { if (e.key === 'Escape') { modal.remove(); removeEventListener('keydown', onEsc); } };
+  addEventListener('keydown', onEsc);
+  document.body.append(modal);
+}
+
+// ============================================================================
+// 3) PROYECTOS DEMO CON CURADURÍA FOTOGRÁFICA 100% VERIFICADA Y COHERENTE
+// Ninguna foto mezclada: exteriores reales en exteriores, lounges reales en lounges,
+// suites en dormitorios, cocinas en cocinas y baños en baños.
+// ============================================================================
+const DEMOS = [
+  {
+    id: 'mjcasavictor',
+    name: 'Casa Víctor',
+    historia: 'Historia de ejemplo: la casa nació alrededor de una pregunta, cómo vivir junto al agua sin perder privacidad. Los voladizos dan sombra y la doble altura reúne a todos al final del día.',
+    area: '385 m² · 2 Niveles',
+    desc: 'Residencia contemporánea de doble altura en hormigón arquitectónico, voladizos profundos, carpintería negra piso-techo y terraza integrada a la piscina.',
+    day: { url: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85' },
+    views3d: [
+      {
+        name: 'Fachada Principal y Acceso',
+        tag: 'Ángulo 01',
+        desc: 'Volumetría frontal de dos niveles con pórtico de doble altura, cochera integrada y jardines de acceso.',
+        dayUrl: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Sala Doble Altura', t: 0, x: 46, y: 58 }, { label: 'Dormitorio Master', t: 3, x: 65, y: 34 }]
+      },
+      {
+        name: 'Pórtico y Voladizo Superior',
+        tag: 'Ángulo 02',
+        desc: 'Alero estructural que protege del asoleamiento directo y enmarca la galería social.',
+        dayUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Cocina con Isla', t: 1, x: 42, y: 54 }]
+      },
+      {
+        name: 'Terraza Social y Piscina',
+        tag: 'Ángulo 03',
+        desc: 'Espejo de agua longitudinal conectado con el comedor interior mediante paños corredizos.',
+        dayUrl: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Comedor Integrado', t: 2, x: 54, y: 50 }]
+      },
+      {
+        name: 'Perspectiva Jardín Posterior',
+        tag: 'Ángulo 04',
+        desc: 'Relación de las terrazas privadas superiores y el solárium con el paisaje perimetral.',
+        dayUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Sala Principal', t: 0, x: 52, y: 56 }]
+      },
+      {
+        name: 'Corte Espacial Doble Altura',
+        tag: 'Ángulo 05',
+        desc: 'Perspectiva interior del vacío central que articula visualmente Planta Baja y Planta Alta.',
+        dayUrl: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Baño Spa en Piedra', t: 4, x: 64, y: 46 }]
+      }
+    ],
+    rooms: [
+      {
+        name: 'Sala Principal Doble Altura',
+        dayUrl: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85',
+        info: '48.5 m² · Porcelanato piedra gris mate · Cielorraso con fosa lumínica 2700K · Nogal natural',
+        level: 'PLANTA BAJA', x: 28, y: 58,
+        go: [{ t: 1, label: 'Ir a Cocina de Autor', x: 66, y: 52 }, { t: 2, label: 'Ir a Comedor Integrado', x: 40, y: 64 }]
+      },
+      {
+        name: 'Cocina de Autor con Isla',
+        dayUrl: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=2000&q=85',
+        info: '31.0 m² · Piedra sinterizada Calacatta · Herrajes negros satinados · Isla monolítica central',
+        level: 'PLANTA BAJA', x: 54, y: 34,
+        go: [{ t: 2, label: 'Pasar a Comedor Integrado', x: 74, y: 56 }, { t: 0, label: 'Volver a Sala Principal', x: 26, y: 54 }]
+      },
+      {
+        name: 'Comedor Integrado',
+        dayUrl: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=2000&q=85',
+        info: '34.8 m² · Mesa para 8 comensales en travertino · Luminaria lineal suspendida · Salida a terraza',
+        level: 'PLANTA BAJA', x: 76, y: 58,
+        go: [{ t: 3, label: 'Subir a Dormitorio Master', x: 78, y: 44 }, { t: 1, label: 'Ver Cocina de Autor', x: 34, y: 52 }]
+      },
+      {
+        name: 'Dormitorio Master',
+        dayUrl: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=2000&q=85',
+        info: '44.2 m² · Cabecero tapizado en lino · Paneles acanalados · Balcón privado hacia fachada principal',
+        level: 'PLANTA ALTA', x: 68, y: 46,
+        go: [{ t: 4, label: 'Entrar a Baño Spa en Piedra', x: 72, y: 54 }, { t: 0, label: 'Bajar a Sala Principal', x: 25, y: 60 }]
+      },
+      {
+        name: 'Baño Spa en Piedra',
+        dayUrl: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=2000&q=85',
+        info: '22.4 m² · Revestimiento continuo en piedra natural · Espejo retroiluminado · Ducha lluvia',
+        level: 'PLANTA ALTA', x: 35, y: 38,
+        go: [{ t: 3, label: 'Volver a Dormitorio Master', x: 36, y: 56 }]
+      }
+    ],
+    files: [
+      { name: 'Lámina A-01 · Fachada Principal Casa Víctor', meta: 'Elevación y materialidad · 4K', type: 'image/jpeg', url: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85' },
+      { name: 'Lámina I-01 · Interiorismo Doble Altura', meta: 'Memoria de acabados y luminarias', type: 'image/jpeg', url: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85' }
+    ]
+  },
+  {
+    id: 'mjpabellonaltiplano',
+    name: 'Pabellón Altiplano',
+    historia: 'Historia de ejemplo: el terreno pedía horizontalidad. Cada losa se estira para enmarcar el paisaje y el agua refleja la casa cuando cae la tarde.',
+    area: '490 m² · 2 Niveles',
+    desc: 'Villa horizontal minimalista organizada alrededor de un espejo de agua central, muros de hormigón visto y carpintería corrediza oculta.',
+    day: { url: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85' },
+    views3d: [
+      {
+        name: 'Espejo de Agua y Fachada Sur',
+        tag: 'Ángulo 01',
+        desc: 'Losas horizontales en voladizo reflejadas sobre la piscina desbordante y solárium.',
+        dayUrl: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Salón Contemplativo', t: 0, x: 46, y: 54 }]
+      },
+      {
+        name: 'Volumetría y Galería Cubierta',
+        tag: 'Ángulo 02',
+        desc: 'Transición sin umbrales entre el salón social y las terrazas perimetrales.',
+        dayUrl: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Suite Panorámica', t: 2, x: 58, y: 36 }]
+      },
+      {
+        name: 'Acceso Peatonal en Piedra',
+        tag: 'Ángulo 03',
+        desc: 'Fachada de ingreso resguardada por muros ciegos para privacidad y control térmico.',
+        dayUrl: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Cocina Monolítica', t: 1, x: 50, y: 54 }]
+      },
+      {
+        name: 'Implantación y Jardines',
+        tag: 'Ángulo 04',
+        desc: 'Integración topográfica del pabellón con las plataformas verdes del terreno.',
+        dayUrl: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Baño Monolítico', t: 3, x: 46, y: 46 }]
+      }
+    ],
+    rooms: [
+      {
+        name: 'Salón Contemplativo al Jardín',
+        dayUrl: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=85',
+        info: '64.0 m² · Hormigón abujardado · Piso en roble natural · Apertura esquinera completa al jardín',
+        level: 'PLANTA BAJA', x: 32, y: 55,
+        go: [{ t: 1, label: 'Ir a Cocina Monolítica', x: 68, y: 52 }]
+      },
+      {
+        name: 'Cocina Monolítica en Roble',
+        dayUrl: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2000&q=85',
+        info: '38.0 m² · Isla central en piedra natural · Columnas de hornos integradas en madera',
+        level: 'PLANTA BAJA', x: 64, y: 40,
+        go: [{ t: 2, label: 'Subir a Suite Panorámica', x: 74, y: 48 }, { t: 0, label: 'Volver al Salón', x: 26, y: 55 }]
+      },
+      {
+        name: 'Suite Panorámica Altiplano',
+        dayUrl: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=2000&q=85',
+        info: '52.0 m² · Vista abierta al valle · Texturas minerales cálidas · Domótica integral',
+        level: 'PLANTA ALTA', x: 66, y: 46,
+        go: [{ t: 3, label: 'Entrar a Baño en Travertino', x: 70, y: 56 }, { t: 0, label: 'Bajar al Salón', x: 25, y: 60 }]
+      },
+      {
+        name: 'Baño Monolítico en Travertino',
+        dayUrl: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=2000&q=85',
+        info: '21.0 m² · Lavamanos tallado en bloque · Luz cenital rasante sobre muro de piedra',
+        level: 'PLANTA ALTA', x: 35, y: 42,
+        go: [{ t: 2, label: 'Volver a Suite Panorámica', x: 35, y: 55 }]
+      }
+    ],
+    files: [
+      { name: 'Implantación General · Pabellón Altiplano', meta: 'Planta de techos y espejo de agua', type: 'image/jpeg', url: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85' }
+    ]
+  },
+  {
+    id: 'mjpenthouseaurea',
+    name: 'Penthouse Áurea',
+    historia: 'Historia de ejemplo: un apartamento pensado para volver del trabajo y bajar el ritmo, con madera cálida, luz indirecta y la ciudad como fondo.',
+    area: '265 m² · Piso 28',
+    desc: 'Interiorismo ejecutivo en altura con salón social panorámico, carpintería acústica en nogal americano, terraza Sky Lounge y suite privada.',
+    day: { url: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85' },
+    views3d: [
+      {
+        name: 'Grand Lounge & Paneles en Nogal',
+        tag: 'Ángulo 01',
+        desc: 'Salón social principal con mobiliario de autor, paneles acústicos en madera y luz indirecta perimetral.',
+        dayUrl: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Explorar Grand Lounge', t: 0, x: 48, y: 56 }, { label: 'Cocina Arquitectónica', t: 2, x: 70, y: 50 }]
+      },
+      {
+        name: 'Terraza Sky Lounge',
+        tag: 'Ángulo 02',
+        desc: 'Expansión exterior cubierta con barandas de cristal laminado e iluminación rasante en deck.',
+        dayUrl: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Ver Terraza Exterior', t: 1, x: 52, y: 55 }]
+      },
+      {
+        name: 'Comedor & Cocina Arquitectónica',
+        tag: 'Ángulo 03',
+        desc: 'Isla central en cuarcita oscura integrada al comedor ejecutivo para diez personas.',
+        dayUrl: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Entrar a Cocina & Barra', t: 2, x: 50, y: 54 }]
+      },
+      {
+        name: 'Master Suite Ejecutiva',
+        tag: 'Ángulo 04',
+        desc: 'Dormitorio principal en nivel privado con cabezal arquitectónico continuo y vestidor.',
+        dayUrl: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=2000&q=85',
+        pins: [{ label: 'Entrar a Master Suite', t: 3, x: 50, y: 54 }]
+      }
+    ],
+    rooms: [
+      {
+        name: 'Grand Lounge Ejecutivo',
+        dayUrl: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=85',
+        info: '58.0 m² · Revestimiento en nogal americano · Piso en piedra gris satinada · Escenas DALI 2700K',
+        level: 'PLANTA BAJA', x: 32, y: 54,
+        go: [{ t: 1, label: 'Salir a Terraza Sky Lounge', x: 70, y: 52 }, { t: 2, label: 'Ir a Cocina Arquitectónica', x: 38, y: 60 }]
+      },
+      {
+        name: 'Terraza Sky Lounge',
+        dayUrl: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=2000&q=85',
+        info: '46.0 m² · Estar exterior cubierto · Madera tecnológica de exterior · Audio ambiental integrado',
+        level: 'PLANTA BAJA', x: 76, y: 56,
+        go: [{ t: 0, label: 'Volver a Grand Lounge', x: 30, y: 54 }]
+      },
+      {
+        name: 'Cocina Arquitectónica & Barra',
+        dayUrl: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=2000&q=85',
+        info: '31.0 m² · Piedra natural oscura · Grifería grafito cepillado · Electrodomésticos panelados',
+        level: 'PLANTA BAJA', x: 56, y: 35,
+        go: [{ t: 3, label: 'Subir a Master Suite', x: 72, y: 46 }, { t: 0, label: 'Volver al Lounge', x: 26, y: 56 }]
+      },
+      {
+        name: 'Master Suite Ejecutiva & Spa',
+        dayUrl: 'https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=2000&q=85',
+        info: '48.0 m² · Textiles orgánicos · Carpintería acústica · Baño spa integrado en mármol oscuro',
+        level: 'PLANTA ALTA', x: 60, y: 45,
+        go: [{ t: 0, label: 'Bajar a Grand Lounge', x: 28, y: 58 }]
+      }
+    ],
+    files: [
+      { name: 'Dossier Interiorismo · Penthouse Áurea', meta: 'Carpintería en nogal y luminarias', type: 'image/jpeg', url: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=85' }
+    ]
+  }
+];
+
+const ST = [
+  ['exterior', 'Exterior'],
+  ['modelo', 'Vistas'],
+  ['planos', 'Planos'],
+  ['recorrido', 'Recorrido'],
+  ['carpeta', 'Carpeta']
+];
+
+let items = [], hour = 0, ri = 0, vi3d = 0, heroIdx = 0;
+let primero = '';
+try { primero = localStorage.getItem('primero') || ''; } catch (e) {}
+const all = () => {
+  const l = items.length ? items : DEMOS, f = l.find(p => p.id === primero);
+  return f ? [f, ...l.filter(p => p !== f)] : l;
+};
+
+// Normaliza cualquier vista o ambiente (antiguo o nuevo) al formato { dayUrl, nightUrl, name, desc, ... }
+function normalizeView(v, fallbackDesc = '') {
+  const dayUrl = v?.dayUrl || v?.day?.url || v?.url || '';
+  const nightUrl = v?.nightUrl || v?.night?.url || '';
+  return {
+    ...v,
+    dayUrl,
+    nightUrl,
+    name: v?.name || 'Vista Arquitectónica',
+    desc: v?.desc || v?.info || fallbackDesc
+  };
+}
+
+function getViews3D(p) {
+  if (p.views3d && p.views3d.length) {
+    return p.views3d.map((v, i) => ({
+      ...normalizeView(v, p.desc),
+      tag: v.tag || `Ángulo 0${i + 1}`
+    }));
+  }
+  const out = [];
+  if (p.day) {
+    out.push({
+      name: 'Perspectiva Principal',
+      tag: 'Ángulo 01',
+      desc: p.desc || 'Vista exterior principal del proyecto.',
+      dayUrl: p.day.url,
+      nightUrl: p.night?.url || ''
+    });
+  }
+  for (const f of (p.facades || [])) {
+    const nv = normalizeView(f, p.desc);
+    if (nv.dayUrl && !out.some(x => x.dayUrl === nv.dayUrl)) {
+      out.push({ ...nv, tag: `Ángulo 0${out.length + 1}` });
+    }
+  }
+  return out;
+}
+
+function getFacades(p) {
+  if (p.facades && p.facades.length) return p.facades.map(f => normalizeView(f, p.desc));
+  const v3 = getViews3D(p);
+  if (v3.length) return v3;
+  return p.day ? [{ name: p.name, desc: p.desc, dayUrl: p.day.url, nightUrl: p.night?.url || '' }] : [];
+}
+
+function getRooms(p) {
+  return (p.rooms || []).map(r => normalizeView(r, p.desc));
+}
+
+// ============================================================================
+// 4) INICIO (#inicio): HERO SINCRONIZADO DÍA/NOCHE + PORTAFOLIO DE CLIENTES
+// ============================================================================
+function home() {
+  const first = all()[0];
+  const heroViews = getViews3D(first).slice(0, 4);
+  heroIdx = Math.min(heroIdx, Math.max(0, heroViews.length - 1));
+  preload(heroViews.flatMap(v => [v.dayUrl, v.nightUrl]));
+
+  const initialV = heroViews[heroIdx] || {
+    dayUrl: first.day?.url || '',
+    nightUrl: first.night?.url || '',
+    name: first.name,
+    desc: first.desc
+  };
+
+  const viewer = createSyncedDayNightViewer({
+    initialView: initialV,
+    initialHour: hour,
+    onTimeChange: val => { hour = val; },
+    allowCompare: true
+  });
+
+  const descEl = el('p', { textContent: initialV.desc || first.desc || '' });
+  const pinsWrap = el('div', { style: 'position:absolute;inset:0;z-index:5;pointer-events:none' });
+  viewer.stage.append(pinsWrap);
+
+  const roomsFirst = getRooms(first);
+  const drawHeroPins = v => {
+    pinsWrap.textContent = '';
+    for (const pin of (v.pins || [])) {
+      if (!roomsFirst[pin.t]) continue;
+      pinsWrap.append(el('button', {
+        className: 'pin',
+        type: 'button',
+        style: `left:${pin.x}%;top:${pin.y}%;pointer-events:auto`,
+        ariaLabel: pin.label,
+        onclick: () => { ri = pin.t; location.hash = `p-${first.id}-recorrido`; }
+      }, el('span', { textContent: pin.label })));
+    }
+  };
+  drawHeroPins(initialV);
+
+  viewer.stage.append(
+    el('div', { className: 'stage-top' },
+      el('div', { className: 'pill-info', textContent: `PROYECTO DESTACADO · ${first.name}` }),
+      el('div', { className: 'stage-tools' }, viewer.compareBtn)
+    ),
+    el('div', { className: 'stage-bottom' },
+      el('div', { className: 'over-info' },
+        el('h1', { textContent: 'TU PROYECTO, ANTES DE CONSTRUIRLO' }),
+        descEl,
+        el('div', { className: 'btn-row' },
+          el('a', { className: 'btn main-btn', href: `#p-${first.id}-exterior`, textContent: `Recorrer ${first.name} →` })
+        )
+      ),
+      viewer.atmoControl
+    )
+  );
+
+  let thumbBtns = [];
+  thumbBtns = heroViews.map((v, idx) => el('button', {
+    className: 'thumb-btn',
+    type: 'button',
+    ariaPressed: String(idx === heroIdx),
+    onclick: () => {
+      heroIdx = idx;
+      thumbBtns.forEach((b, j) => b.ariaPressed = String(j === idx));
+      viewer.setView(v);
+      descEl.textContent = v.desc || first.desc || '';
+      drawHeroPins(v);
+    }
+  },
+    el('img', { src: v.dayUrl, alt: v.name }),
+    el('div', {},
+      el('small', { textContent: v.tag || `Ángulo 0${idx + 1}` }),
+      el('b', { textContent: v.name })
+    )
+  ));
+
+  const heroSection = el('section', { className: 'hero-wrap' },
+    viewer.stage
+  );
+
+  // Grilla de Proyectos
+  const g = el('div', { className: 'grid' });
+  const q = el('input', { type: 'search', placeholder: 'Buscar proyecto…', ariaLabel: 'Buscar proyecto' });
+
+  const drawCatalog = () => {
+    g.textContent = '';
+    const term = q.value.trim().toLowerCase();
+    const list = all().filter(p => (`${p.name} ${p.historia || ''} ${p.desc || ''}`).toLowerCase().includes(term));
+    for (const p of list) {
+      const coverUrl = p.day?.url || getViews3D(p)[0]?.dayUrl || '';
+      const vCount = getViews3D(p).length;
+      const rCount = getRooms(p).length;
+      g.append(
+        el('a', { className: 'card', href: `#p-${p.id}-exterior` },
+          el('div', { className: 'card-media' },
+            coverUrl ? el('img', { src: coverUrl, alt: p.name }) : el('div', { style: 'height:100%;display:grid;place-items:center' }, brandMarkSVG(56, true)),
+            el('span', { className: 'card-badge', textContent: `${vCount} Vistas Día/Noche · ${rCount} Ambientes` })
+          ),
+          el('div', { className: 'card-body' },
+            el('b', { textContent: p.name }),
+            el('div', { className: 'card-meta' },
+              el('span', { textContent: p.historia ? 'Conoce su historia' : 'Ver proyecto' }),
+              el('span', { className: 'card-link', textContent: p.area || 'Abrir entrega →' })
+            )
+          )
+        )
+      );
+    }
+    if (!g.children.length) {
+      g.append(el('p', { style: 'color:var(--mut)', textContent: 'No se encontraron proyectos con ese criterio.' }));
+    }
+  };
+  q.oninput = drawCatalog;
+  drawCatalog();
+
+  return el('div', {},
+    heroSection,
+    el('div', { className: 'pad' },
+      el('div', { className: 'tools' },
+        el('div', {},
+          el('h2', { textContent: 'PORTAFOLIO Y BASE PÚBLICA DE CLIENTES' }),
+          el('p', { style: 'color:var(--mut);font-size:14px', textContent: 'Cada vista exterior e interior cuenta con simulación y comparación Día / Atardecer / Noche.' })
+        ),
+        q
+      ),
+      g
+    )
+  );
+}
+
+// ============================================================================
+// 5) EXTERIOR: FACHADAS CON DÍA / ATARDECER / NOCHE Y CORTINA COMPARADORA
+// ============================================================================
+function exterior(p) {
+  const facades = getFacades(p);
+  if (!facades.length) {
+    return el('div', { className: 'pad' }, el('h2', { textContent: p.name }), el('p', { textContent: 'Sin fachadas cargadas.' }));
+  }
+  preload(facades.flatMap(f => [f.dayUrl, f.nightUrl]));
+
+  let fIdx = 0;
+  const viewer = createSyncedDayNightViewer({
+    initialView: facades[0],
+    initialHour: hour,
+    onTimeChange: val => { hour = val; },
+    allowCompare: true
+  });
+
+  const descEl = el('p', { textContent: facades[0].desc || p.desc || '' });
+  const facadeBtns = facades.map((f, i) => el('button', {
+    className: 'glass-btn',
+    type: 'button',
+    textContent: f.name,
+    ariaPressed: String(i === 0),
+    onclick: () => {
+      fIdx = i;
+      facadeBtns.forEach((b, j) => b.ariaPressed = String(j === i));
+      viewer.setView(f);
+      descEl.textContent = f.desc || p.desc || '';
+    }
+  }));
+
+  viewer.stage.append(
+    el('div', { className: 'stage-top' },
+      el('div', { className: 'pill-info', textContent: 'EXTERIOR' }),
+      el('div', { className: 'stage-tools' },
+        viewer.compareBtn,
+        el('button', { className: 'glass-btn', type: 'button', textContent: 'Pantalla completa ⤢', onclick: () => openFullscreenViewer(facades[fIdx], `${p.name} · ${facades[fIdx].name}`, viewer.getHour()) })
+      )
+    ),
+    el('div', { className: 'stage-bottom' },
+      el('div', { className: 'over-info' },
+        el('h1', { textContent: p.name }),
+        descEl
+      ),
+      viewer.atmoControl
+    )
+  );
+  if (!p.historia) return viewer.stage;
+  return el('div', { className: 'con-historia' }, viewer.stage,
+    el('article', { className: 'historia' }, el('h2', { textContent: 'La historia' }), el('p', { textContent: p.historia })));
+}
+
+// ============================================================================
+// 6) VISTAS 3D: TODOS LOS ÁNGULOS CON SU PROPIA VERSIÓN DÍA Y NOCHE ALINEADA
+// ============================================================================
+function modelo(p) {
+  const views = getViews3D(p);
+  if (!views.length) {
+    return el('div', { className: 'pad' },
+      el('h2', { textContent: 'VISTAS' }),
+      el('p', { textContent: 'Este proyecto aún no tiene vistas 3D cargadas.' })
+    );
+  }
+
+  vi3d = (vi3d + views.length) % views.length;
+  preload(views.flatMap(v => [v.dayUrl, v.nightUrl]));
+
+  const viewer = createSyncedDayNightViewer({
+    initialView: views[vi3d],
+    initialHour: hour,
+    onTimeChange: val => { hour = val; },
+    allowCompare: true
+  });
+
+  const pinsBox = el('div', { style: 'position:absolute;inset:0;z-index:5;pointer-events:none' });
+  viewer.stage.append(pinsBox);
+
+  const pillEl = el('div', { className: 'pill-info' });
+  const titleEl = el('h1');
+  const descEl = el('p');
+  let thumbBtns = [];
+  const rooms = getRooms(p);
+
+  function selectAngle(nextIdx) {
+    vi3d = (nextIdx + views.length) % views.length;
+    const v = views[vi3d];
+    viewer.setView(v);
+    pillEl.textContent = `${v.tag || `ÁNGULO 0${vi3d + 1}`} · ${vi3d + 1} DE ${views.length}`;
+    titleEl.textContent = v.name;
+    descEl.textContent = v.desc || p.desc || '';
+    thumbBtns.forEach((b, j) => b.ariaPressed = String(j === vi3d));
+
+    pinsBox.textContent = '';
+    const pins = v.pins || (rooms.length ? [{ label: `Entrar a ${rooms[vi3d % rooms.length].name}`, t: vi3d % rooms.length, x: 52, y: 55 }] : []);
+    for (const pin of pins) {
+      if (!rooms[pin.t]) continue;
+      pinsBox.append(el('button', {
+        className: 'pin',
+        type: 'button',
+        style: `left:${pin.x}%;top:${pin.y}%;pointer-events:auto`,
+        ariaLabel: pin.label,
+        onclick: () => { ri = pin.t; location.hash = `p-${p.id}-recorrido`; }
+      }, el('span', { textContent: pin.label })));
+    }
+  }
+
+  viewer.stage.append(
+    el('div', { className: 'stage-top' },
+      pillEl,
+      el('div', { className: 'stage-tools' },
+        viewer.compareBtn,
+        el('button', { className: 'glass-btn', type: 'button', textContent: 'Pantalla completa ⤢', onclick: () => openFullscreenViewer(views[vi3d], `${p.name} · ${views[vi3d].name}`, viewer.getHour()) })
+      )
+    ),
+    el('div', { className: 'stage-bottom' },
+      el('div', { className: 'over-info' },
+        titleEl,
+        descEl
+      ),
+      viewer.atmoControl
+    )
+  );
+
+  thumbBtns = views.map((v, idx) => el('button', {
+    className: 'thumb-btn',
+    type: 'button',
+    ariaPressed: String(idx === vi3d),
+    onclick: () => selectAngle(idx)
+  },
+    el('img', { src: v.dayUrl, alt: v.name }),
+    el('div', {},
+      el('small', { textContent: `${v.tag || `Ángulo 0${idx + 1}`} · Día/Noche` }),
+      el('b', { textContent: v.name })
+    )
+  ));
+
+  selectAngle(vi3d);
+  return el('div', { className: 'views3d-wrap' },
+    viewer.stage,
+    el('div', { className: 'filmstrip', role: 'tablist', ariaLabel: 'Ángulos 3D del proyecto' }, ...thumbBtns)
+  );
+}
+
+// ============================================================================
+// 7) PLANOS ARQUITECTÓNICOS INTERACTIVOS (MULTINIVEL + VECTORIAL TÉCNICO)
+// ============================================================================
+function buildBlueprintSVG(levelName) {
+  const isUpper = levelName.toUpperCase().includes('ALTA');
+  const grid = Array.from({ length: 15 }, (_, i) => `<line x1="${i * 60}" y1="0" x2="${i * 60}" y2="520" stroke="#1b2e42" stroke-width="1"/>`).join('') +
+               Array.from({ length: 9 }, (_, i) => `<line x1="0" y1="${i * 60}" x2="840" y2="${i * 60}" stroke="#1b2e42" stroke-width="1"/>`).join('');
+
+  const pb = `
+    <rect x="495" y="68" width="265" height="122" fill="#132c42" stroke="#8fb0cc" stroke-width="2"/>
+    <text x="627" y="133" fill="#8fb0cc" font-size="11" letter-spacing="3" text-anchor="middle">TERRAZA &amp; PISCINA</text>
+    <rect x="80" y="70" width="680" height="370" fill="#13202e" fill-opacity="0.6" stroke="#f2f4f5" stroke-width="7"/>
+    <line x1="365" y1="70" x2="365" y2="275" stroke="#f2f4f5" stroke-width="5"/>
+    <line x1="80" y1="245" x2="260" y2="245" stroke="#f2f4f5" stroke-width="4"/>
+    <line x1="535" y1="192" x2="760" y2="192" stroke="#f2f4f5" stroke-width="5"/>
+    <g stroke="#8fb0cc" stroke-width="1.4" fill="#1a2c3e">
+      <rect x="405" y="112" width="105" height="44"/>
+      <path d="M130 295 h125 v85 h-35 v-50 h-90 z"/>
+      <rect x="575" y="275" width="130" height="66" rx="3"/>
+      <rect x="380" y="215" width="115" height="48" fill="none"/>
+    </g>
+    <text x="175" y="162" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">ACCESO PRINCIPAL</text>
+    <text x="235" y="408" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">ÁREA SOCIAL</text>
+    <text x="457" y="180" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">COCINA</text>
+    <text x="640" y="370" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">COMEDOR / TERRAZA</text>
+  `;
+
+  const pa = `
+    <rect x="115" y="80" width="625" height="350" fill="#13202e" fill-opacity="0.6" stroke="#f2f4f5" stroke-width="7"/>
+    <rect x="125" y="245" width="215" height="175" fill="#0b131c" stroke="#8fb0cc" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <line x1="125" y1="245" x2="340" y2="420" stroke="#2f5d86" stroke-width="1"/>
+    <line x1="340" y1="245" x2="125" y2="420" stroke="#2f5d86" stroke-width="1"/>
+    <text x="232" y="336" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">DOBLE ALTURA</text>
+    <line x1="455" y1="80" x2="455" y2="430" stroke="#f2f4f5" stroke-width="5"/>
+    <line x1="115" y1="245" x2="740" y2="245" stroke="#f2f4f5" stroke-width="4"/>
+    <g stroke="#8fb0cc" stroke-width="1.4" fill="#1a2c3e">
+      <rect x="535" y="125" width="120" height="96" rx="3"/>
+      <ellipse cx="220" cy="148" rx="36" ry="19"/>
+      <rect x="295" y="96" width="135" height="38"/>
+    </g>
+    <text x="265" y="216" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">BAÑO SPA &amp; VESTIDOR</text>
+    <text x="595" y="275" fill="#8fb0cc" font-size="11" letter-spacing="2" text-anchor="middle">MASTER SUITE</text>
+  `;
+
+  return svg(`
+    <rect width="840" height="520" fill="#0f1823"/>
+    ${grid}
+    <g stroke="#c8973f" stroke-width="1" stroke-opacity="0.8">
+      <line x1="80" y1="38" x2="760" y2="38"/><line x1="80" y1="31" x2="80" y2="45"/><line x1="760" y1="31" x2="760" y2="45"/>
+    </g>
+    <text x="420" y="27" fill="#c8973f" font-size="11" letter-spacing="3" text-anchor="middle">COTAS GENERALES · EJE A — EJE D</text>
+    ${isUpper ? pa : pb}
+    <g transform="translate(555, 472)">
+      <rect width="250" height="28" fill="#162231" stroke="#2f5d86"/>
+      <text x="125" y="18" fill="#f2f4f5" font-size="10" letter-spacing="2.4" text-anchor="middle">MARCOS JIMENEZ · ${levelName}</text>
+    </g>
+  `);
+}
+
+function planos(p) {
+  const wrap = el('div', { className: 'pad' });
+  const rooms = getRooms(p);
+  const uploadedPlans = p.plans && p.plans.length ? p.plans : (p.plan ? [{ name: 'Planta General', url: p.plan.url }] : []);
+
+  if (uploadedPlans.length) {
+    let pIdx = 0;
+    const holder = el('div', { className: 'plan-card' });
+    const renderUploadedPlan = idx => {
+      pIdx = idx;
+      const pl = uploadedPlans[idx];
+      holder.replaceChildren(el('img', { src: pl.url, alt: pl.name || p.name }));
+    };
+    const tabs = uploadedPlans.map((pl, i) => el('button', {
+      type: 'button',
+      textContent: pl.name || `Plano 0${i + 1}`,
+      ariaPressed: String(i === 0),
+      onclick: e => {
+        tabs.forEach(b => b.ariaPressed = String(b === e.currentTarget));
+        renderUploadedPlan(i);
+      }
+    }));
+    renderUploadedPlan(0);
+    wrap.append(
+      el('div', { className: 'plan-header' },
+        el('h2', { style: 'margin:0', textContent: `PLANOS ARQUITECTÓNICOS · ${p.name}` }),
+        el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' },
+          ...tabs,
+          el('button', { type: 'button', textContent: 'Pantalla completa ⤢', onclick: () => openFullscreenViewer({ dayUrl: uploadedPlans[pIdx].url, name: uploadedPlans[pIdx].name }, `${p.name} · Plano`, 0) })
+        )
+      ),
+      holder
+    );
+    return wrap;
+  }
+
+  const levels = [...new Set(rooms.filter(x => x.level).map(x => x.level))];
+  if (!levels.length) {
+    wrap.append(el('h2', { textContent: 'PLANOS' }), el('p', { textContent: 'Este proyecto todavía no tiene planos cargados.' }));
+    return wrap;
+  }
+
+  const holder = el('div');
+  const drawVectorLevel = lvl => {
+    holder.textContent = '';
+    const card = el('div', { className: 'plan-card' }, buildBlueprintSVG(lvl));
+    rooms.forEach((rm, idx) => {
+      if (rm.level !== lvl) return;
+      card.append(el('button', {
+        className: 'pin show-label',
+        type: 'button',
+        style: `left:${rm.x || 50}%;top:${rm.y || 50}%`,
+        ariaLabel: rm.name,
+        onclick: () => { ri = idx; location.hash = `p-${p.id}-recorrido`; }
+      }, el('span', { textContent: rm.name })));
+    });
+    holder.append(
+      card,
+      el('div', { className: 'plan-legend' },
+        el('span', { textContent: 'Toca cualquier nodo ocre sobre el plano para entrar al ambiente correspondiente.' }),
+        el('span', { textContent: `${p.name} · ${lvl}` })
+      )
+    );
+  };
+
+  const lvlBtns = levels.map((lvl, i) => el('button', {
+    type: 'button',
+    textContent: lvl,
+    ariaPressed: String(i === 0),
+    onclick: e => {
+      lvlBtns.forEach(b => b.ariaPressed = String(b === e.currentTarget));
+      drawVectorLevel(lvl);
+    }
+  }));
+
+  drawVectorLevel(levels[0]);
+  wrap.append(
+    el('div', { className: 'plan-header' },
+      el('div', {},
+        el('h2', { style: 'margin-bottom:3px', textContent: 'PLANTAS ARQUITECTÓNICAS INTERACTIVAS' }),
+        el('p', { style: 'color:var(--mut);font-size:14px', textContent: 'Selecciona el nivel y toca un ambiente para recorrerlo de día o de noche.' })
+      ),
+      el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' }, ...lvlBtns)
+    ),
+    holder
+  );
+  return wrap;
+}
+
+// ============================================================================
+// 8) RECORRIDO INTERIOR: AMBIENTES CON DÍA / ATARDECER / NOCHE SINCRONIZADO
+// ============================================================================
+function recorrido(p) {
+  const rooms = getRooms(p);
+  if (!rooms.length) {
+    return el('div', { className: 'pad' },
+      el('h2', { textContent: 'RECORRIDO INTERIOR' }),
+      el('p', { textContent: 'Aún no hay ambientes cargados en este proyecto.' })
+    );
+  }
+
+  ri = (ri + rooms.length) % rooms.length;
+  preload(rooms.flatMap(r => [r.dayUrl, r.nightUrl]));
+
+  const viewer = createSyncedDayNightViewer({
+    initialView: rooms[ri],
+    initialHour: hour,
+    onTimeChange: val => { hour = val; },
+    allowCompare: true
+  });
+
+  const pinsBox = el('div', { style: 'position:absolute;inset:0;z-index:5;pointer-events:none' });
+  viewer.stage.append(pinsBox);
+
+  const pillEl = el('div', { className: 'pill-info' });
+  const titleEl = el('h1');
+  const infoEl = el('p');
+  let sideBtns = [];
+
+  function goRoom(nextIdx) {
+    ri = (nextIdx + rooms.length) % rooms.length;
+    const rm = rooms[ri];
+    viewer.setView(rm);
+    pillEl.textContent = `${rm.level || 'INTERIOR'} · AMBIENTE ${ri + 1} DE ${rooms.length}`;
+    titleEl.textContent = rm.name;
+    infoEl.textContent = rm.info || rm.desc || '';
+    sideBtns.forEach((b, j) => b.ariaPressed = String(j === ri));
+
+    pinsBox.textContent = '';
+    const navs = rm.go && rm.go.length
+      ? rm.go
+      : (rooms.length > 1 ? [{ label: `Ir a ${rooms[(ri + 1) % rooms.length].name}`, t: (ri + 1) % rooms.length, x: 52, y: 56 }] : []);
+    for (const h of navs) {
+      if (!rooms[h.t]) continue;
+      pinsBox.append(el('button', {
+        className: 'pin',
+        type: 'button',
+        style: `left:${h.x}%;top:${h.y}%;pointer-events:auto`,
+        ariaLabel: h.label,
+        onclick: () => goRoom(h.t)
+      }, el('span', { textContent: h.label })));
+    }
+  }
+
+  viewer.stage.append(
+    el('div', { className: 'stage-top' },
+      pillEl,
+      el('div', { className: 'stage-tools' },
+        viewer.compareBtn,
+        el('button', { className: 'glass-btn', type: 'button', textContent: 'Ver en Planos', onclick: () => { location.hash = `p-${p.id}-planos`; } }),
+        el('button', { className: 'glass-btn', type: 'button', textContent: 'Pantalla completa ⤢', onclick: () => openFullscreenViewer(rooms[ri], `${p.name} · ${rooms[ri].name}`, viewer.getHour()) })
+      )
+    ),
+    el('div', { className: 'stage-bottom' },
+      el('div', { className: 'over-info' },
+        titleEl,
+        infoEl
+      ),
+      viewer.atmoControl
+    )
+  );
+
+  sideBtns = rooms.map((rm, i) => el('button', {
+    className: 'room-item',
+    type: 'button',
+    ariaPressed: String(i === ri),
+    onclick: () => goRoom(i)
+  },
+    el('img', { src: rm.dayUrl, alt: rm.name }),
+    el('div', {},
+      el('small', { textContent: `${rm.level || 'INTERIOR'} · Día/Noche` }),
+      el('span', { textContent: rm.name })
+    )
+  ));
+
+  goRoom(ri);
+  return el('div', { className: 'split' },
+    viewer.stage,
+    el('aside', { className: 'side' },
+      el('div', { className: 'side-title', textContent: `RECORRIDO (${rooms.length})` }),
+      ...sideBtns
+    )
+  );
+}
+
+// ============================================================================
+// 9) CARPETA DOCUMENTAL DEL PROYECTO
+// ============================================================================
+function carpeta(p) {
+  const g = el('div', { className: 'grid' });
+  for (const f of (p.files || [])) {
+    const isImg = (f.type || '').startsWith('image/');
+    g.append(el('a', { className: 'doc-card', href: f.url, target: '_blank', rel: 'noopener' },
+      el('div', { className: 'doc-preview' },
+        isImg ? el('img', { src: f.url, alt: f.name }) : el('span', { textContent: (f.name.split('.').pop() || 'PDF').toUpperCase() })
+      ),
+      el('div', { className: 'doc-info' },
+        el('b', { textContent: f.name }),
+        el('small', { textContent: f.meta || 'Abrir o descargar documento →' })
+      )
+    ));
+  }
+  if (!g.children.length) {
+    g.append(el('p', { style: 'color:var(--mut)', textContent: 'Cuando publiques planos PDF, memorias o láminas adicionales, aparecerán en esta carpeta.' }));
+  }
+  return el('div', { className: 'pad' },
+    el('h2', { textContent: `CARPETA TÉCNICA · ${p.name}` }),
+    el('p', { style: 'color:var(--mut);margin-bottom:24px', textContent: 'Documentación oficial del expediente disponible para consulta y descarga pública.' }),
+    g
+  );
+}
+
+// ============================================================================
+// 10) CONTACTO OFICIAL MARCOS JIMENEZ (#contacto)
+// ============================================================================
+// Escribe tu número solo en 'telefono': el enlace wa.me se crea solo.
+const CONTACTO = {
+  telefono: '0424-8919875',
+  correo: 'arq.jimenezmarcos@gmail.com',
+  instagram: '',
+  foto: 'marca/foto.jpg'
+};
+// 0424-8919875 -> 584248919875 (58 = Venezuela). Con '+' se respeta otro país.
+const numeroWa = t => { const n = t.replace(/\D/g, ''); return t.trim().startsWith('+') || n.startsWith('58') ? n : '58' + n.replace(/^0/, ''); };
+CONTACTO.whatsapp = numeroWa(CONTACTO.telefono);
+try { CONTACTO.foto = localStorage.getItem('foto') || CONTACTO.foto; } catch (e) {}
+
+function contacto() {
+  const c = CONTACTO;
+  const foto = el('div', { className: 'foto' }, brandMarkSVG(86, true));
+  const im = el('img', { alt: 'Arquitecto Marcos Jimenez', src: c.foto });
+  im.onload = () => foto.replaceChildren(im);
+
+  let tipo = 'Casa nueva';
+  const idea = el('textarea', {
+    rows: 3,
+    placeholder: 'Ubicación del terreno o inmueble, área aproximada, programa que necesitas y plazos…',
+    ariaLabel: 'Describe tu proyecto'
+  });
+
+  const chips = ['Casa nueva', 'Remodelación', 'Local comercial', 'Interiorismo'].map((t, i) => el('button', {
+    type: 'button',
+    textContent: t,
+    ariaPressed: String(i === 0),
+    onclick: e => {
+      tipo = t;
+      chips.forEach(b => b.ariaPressed = String(b === e.currentTarget));
+    }
+  }));
+
+  const row = (t, v, h) => el('a', { className: 'dato', href: h, target: h.startsWith('http') ? '_blank' : '_self', rel: 'noopener' },
+    el('small', { textContent: t }),
+    el('b', { textContent: v })
+  );
+
+  return el('div', { className: 'contacto' },
+    el('div', { className: 'retrato' },
+      foto,
+      el('h2', { textContent: 'MARCOS JIMENEZ' }),
+      el('p', { textContent: 'Proyectos y obra' })
+    ),
+    el('div', { className: 'habla' },
+      el('h1', { textContent: 'HABLEMOS DE TU PRÓXIMO PROYECTO' }),
+      el('p', { style: 'color:var(--mut)', textContent: 'Selecciona el tipo de encargo y envíame un mensaje directo por WhatsApp:' }),
+      el('div', { className: 'chips' }, ...chips),
+      idea,
+      el('button', {
+        className: 'wa',
+        type: 'button',
+        textContent: 'Enviar consulta por WhatsApp',
+        onclick: () => window.open('https://wa.me/' + c.whatsapp + '?text=' + encodeURIComponent(`Hola Marcos. Proyecto: ${tipo}. ${idea.value.trim()}`), '_blank', 'noopener')
+      }),
+      row('Teléfono / WhatsApp', c.telefono, 'https://wa.me/' + c.whatsapp),
+      row('Correo electrónico', c.correo, 'mailto:' + c.correo),
+      c.instagram ? row('Instagram', '@' + c.instagram, 'https://instagram.com/' + c.instagram) : null
+    )
+  );
+}
+
+// ============================================================================
+// 11) "MI PANEL" (#subir): CONSTRUCTOR DE PARES DÍA + NOCHE POR CADA VISTA
+// Emparejamiento inteligente por lotes + vista previa interactiva + edición/borrado
+// ============================================================================
+function parsePairFilename(filename) {
+  const noExt = filename.replace(/\.[^.]+$/, '');
+  const nightRegex = /(?:[\s_-]+|\b)(noche|night|nocturn[oa]|oscuro)(?:[\s_-]+|\b|$)/i;
+  const dayRegex = /(?:[\s_-]+|\b)(d[ií]a|dia|day|diurn[oa])(?:[\s_-]+|\b|$)/i;
+
+  let slot = 'day';
+  if (nightRegex.test(noExt)) slot = 'night';
+  else if (dayRegex.test(noExt)) slot = 'day';
+
+  const cleanBase = noExt
+    .replace(nightRegex, ' ')
+    .replace(dayRegex, ' ')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim() || 'Vista del proyecto';
+
+  return { baseTitle: cleanBase, key: cleanBase.toLowerCase(), slot };
+}
+
+function buildPanelUI() {
+  const wrap = el('div', { className: 'panel' });
+
+  // Estado editable del formulario de proyecto
+  let editingId = null;
+  let coverState = { dayFile: null, dayUrl: '', nightFile: null, nightUrl: '' };
+  let viewsState = []; // [{ title, desc, dayFile, dayUrl, nightFile, nightUrl }]
+  let roomsState = []; // [{ title, level, info, dayFile, dayUrl, nightFile, nightUrl }]
+  let plansState = []; // [{ title, file, url }]
+  let docsFiles = [];  // File[] o existentes
+
+  const modeNote = el('p', {
+    id: 'mode',
+    textContent: sb
+      ? 'Conectado a Supabase: todo proyecto y par Día/Noche que publiques quedará disponible en línea para tus clientes.'
+      : 'Modo de prueba local: todo lo que subas funciona de inmediato en el navegador (conecta Supabase en index.html para guardarlo permanente en la nube).'
+  });
+
+  // --- SECCIÓN 0: GESTIÓN DE PROYECTOS PUBLICADOS / LOCALES ---
+  const manageList = el('div');
+  function renderManageProjects() {
+    manageList.textContent = '';
+    if (!items.length) {
+      manageList.append(el('p', { style: 'color:var(--mut);font-size:13.5px', textContent: 'Actualmente se muestran los 3 proyectos demostrativos. Al publicar tu primer proyecto, tu portafolio mostrará únicamente tus obras reales.' }));
+      return;
+    }
+    for (const proj of items) {
+      manageList.append(el('div', { className: 'proj-manage-row' },
+        el('div', {},
+          el('strong', { textContent: proj.name }),
+          el('span', { style: 'color:var(--mut);font-size:13px;margin-left:10px', textContent: '' })
+        ),
+        el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap' },
+          el('a', { className: 'btn ghost-btn', href: `#p-${proj.id}-exterior`, textContent: 'Ver' }),
+          el('button', {
+            className: 'ghost-btn',
+            type: 'button',
+            textContent: 'Cargar para editar',
+            onclick: () => loadProjectIntoEditor(proj)
+          }),
+          el('button', {
+            className: 'ghost-btn',
+            type: 'button',
+            textContent: 'Eliminar',
+            onclick: async e => {
+              const b = e.currentTarget;
+              if (b.dataset.ok !== '1') { b.dataset.ok = '1'; b.textContent = 'Toca otra vez para eliminar'; return; }
+              if (sb) {
+                const { data, error } = await sb.from('projects').delete().eq('id', proj.id).select();
+                if (error || !data.length) { b.textContent = 'No se pudo eliminar'; return; }
+              }
+              items = items.filter(x => x.id !== proj.id);
+              renderManageProjects();
+            }
+          })
+        )
+      ));
+    }
+  }
+
+  // --- SECCIÓN 1: FOTO DE PERFIL DE MARCOS JIMENEZ ---
+  const profilePreview = el('div', { className: 'prev' });
+  const profileInput = el('input', { type: 'file', accept: 'image/*' });
+  const profileMsg = el('span', { role: 'status', style: 'margin-left:10px;font-size:13.5px' });
+  profileInput.onchange = () => {
+    const f = profileInput.files[0];
+    if (f) profilePreview.replaceChildren(el('img', { src: URL.createObjectURL(f), alt: f.name, style: 'width:64px;height:64px;object-fit:cover;border-radius:4px' }));
+  };
+  const saveProfileBtn = el('button', {
+    className: 'main-btn',
+    type: 'button',
+    textContent: 'Guardar mi foto',
+    onclick: async e => {
+      const f = profileInput.files[0];
+      if (!f) { profileMsg.textContent = 'Selecciona una imagen primero.'; return; }
+      e.target.disabled = true;
+      profileMsg.textContent = 'Guardando…';
+      try {
+        const bm = await createImageBitmap(f);
+        const k = Math.min(1, 900 / bm.width);
+        const c = el('canvas', { width: Math.round(bm.width * k), height: Math.round(bm.height * k) });
+        c.getContext('2d').drawImage(bm, 0, 0, c.width, c.height);
+        if (sb) {
+          const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', 0.86));
+          const path = 'perfil-' + Date.now() + '.jpg';
+          const { error } = await sb.storage.from('proyectos').upload(path, blob);
+          if (error) throw error;
+          const url = sb.storage.from('proyectos').getPublicUrl(path).data.publicUrl;
+          const r = await sb.from('projects').insert({ id: path.slice(0, -4), data: { foto: url } });
+          if (r.error) throw r.error;
+          CONTACTO.foto = url;
+          profileMsg.textContent = 'Foto actualizada en línea.';
+        } else {
+          const url = c.toDataURL('image/jpeg', 0.86);
+          localStorage.setItem('foto', url);
+          CONTACTO.foto = url;
+          profileMsg.textContent = 'Foto guardada en este navegador.';
+        }
+      } catch (err) {
+        profileMsg.textContent = 'Error: ' + err.message;
+      }
+      e.target.disabled = false;
+    }
+  });
+
+  // --- SECCIÓN 2: DATOS GENERALES Y PORTADA DÍA + NOCHE CON PREVIEW EN VIVO ---
+  const inName = el('input', { placeholder: 'Ej. Casa Los Arcos' });
+  const inClient = el('textarea', { rows: 5, placeholder: 'Qué se buscaba, qué reto tenía el terreno y cómo lo resolviste. No escribas nombres de clientes.' });
+  const inArea = el('input', { placeholder: 'Ej. 380 m² · 2 Niveles' });
+  const inDesc = el('textarea', { rows: 2, placeholder: 'Concepto arquitectónico, materialidad e iluminación…' });
+
+  const coverDaySlot = createImageSlot('Render Portada · DÍA', 'Obligatorio o recomendado', (file, url) => {
+    coverState.dayFile = file; coverState.dayUrl = url; refreshCoverPreview();
+  });
+  const coverNightSlot = createImageSlot('Render Portada · NOCHE', 'Mismo encuadre (si lo omites, se simula)', (file, url) => {
+    coverState.nightFile = file; coverState.nightUrl = url; refreshCoverPreview();
+  });
+  const coverLivePreviewHolder = el('div');
+
+  function refreshCoverPreview() {
+    coverLivePreviewHolder.textContent = '';
+    if (!coverState.dayUrl) return;
+    const pv = createSyncedDayNightViewer({
+      initialView: { dayUrl: coverState.dayUrl, nightUrl: coverState.nightUrl, name: inName.value || 'Vista previa portada' },
+      initialHour: 45,
+      allowCompare: true,
+      compact: true
+    });
+    pv.stage.append(
+      el('div', { className: 'stage-top' },
+        el('div', { className: 'pill-info', textContent: coverState.nightUrl ? 'PAR DÍA + NOCHE REAL VERIFICADO' : 'VISTA PREVIA · NOCHE SIMULADA SOBRE MISMO ENCUADRE' }),
+        pv.compareBtn
+      ),
+      el('div', { className: 'stage-bottom', style: 'justify-content:flex-end' }, pv.atmoControl)
+    );
+    coverLivePreviewHolder.append(el('div', { className: 'preview-box' }, pv.stage));
+  }
+
+  // Utilidad para crear ranura de imagen individual con vista previa limpia
+  function createImageSlot(title, hint, onPick, initialUrl = '') {
+    const thumb = el('img', { src: initialUrl, hidden: !initialUrl, alt: title });
+    const caption = el('span', { textContent: title });
+    const sub = el('small', { textContent: hint });
+    const inp = el('input', { type: 'file', accept: 'image/*' });
+    inp.onchange = () => {
+      const f = inp.files[0];
+      if (!f) return;
+      const u = URL.createObjectURL(f);
+      thumb.src = u;
+      thumb.hidden = false;
+      sub.textContent = f.name;
+      onPick(f, u);
+    };
+    const box = el('label', { className: 'mini-slot' }, thumb, caption, sub, inp);
+    box.setUrl = u => { thumb.src = u || ''; thumb.hidden = !u; };
+    return box;
+  }
+
+  // --- SECCIÓN 3: CONSTRUCTOR DE VISTAS 3D / ÁNGULOS EXTERIORES (DÍA + NOCHE POR ÁNGULO) ---
+  const viewsListEl = el('div', { className: 'builder-list' });
+
+  function renderViewsBuilder() {
+    viewsListEl.textContent = '';
+    viewsState.forEach((item, idx) => {
+      const daySlot = createImageSlot('☀ Imagen de DÍA', 'Encuadre base del ángulo', (f, u) => { item.dayFile = f; item.dayUrl = u; }, item.dayUrl);
+      const nightSlot = createImageSlot('☾ Imagen de NOCHE', 'Mismo encuadre (opcional)', (f, u) => { item.nightFile = f; item.nightUrl = u; }, item.nightUrl);
+
+      viewsListEl.append(el('div', { className: 'pair-card' },
+        el('div', { className: 'pair-top' },
+          el('strong', { textContent: `ÁNGULO 0${idx + 1}` }),
+          el('div', { className: 'pair-actions' },
+            idx > 0 ? el('button', { type: 'button', textContent: '↑', title: 'Subir', onclick: () => { [viewsState[idx - 1], viewsState[idx]] = [viewsState[idx], viewsState[idx - 1]]; renderViewsBuilder(); } }) : null,
+            idx < viewsState.length - 1 ? el('button', { type: 'button', textContent: '↓', title: 'Bajar', onclick: () => { [viewsState[idx + 1], viewsState[idx]] = [viewsState[idx], viewsState[idx + 1]]; renderViewsBuilder(); } }) : null,
+            el('button', { type: 'button', textContent: 'Quitar ✕', onclick: () => { viewsState.splice(idx, 1); renderViewsBuilder(); } })
+          )
+        ),
+        el('div', { className: 'pair-grid' },
+          el('div', { style: 'display:flex;flex-direction:column;gap:8px' },
+            el('input', { value: item.title, placeholder: 'Título (ej. Fachada Sur y Piscina)', oninput: e => { item.title = e.target.value; } }),
+            el('textarea', { rows: 2, value: item.desc, placeholder: 'Descripción breve de este ángulo…', oninput: e => { item.desc = e.target.value; } })
+          ),
+          daySlot,
+          nightSlot
+        )
+      ));
+    });
+  }
+
+  // Emparejamiento automático por lote para Vistas 3D
+  const batchViewsInput = el('input', { type: 'file', accept: 'image/*', multiple: true });
+  batchViewsInput.onchange = () => {
+    const map = new Map();
+    for (const f of batchViewsInput.files) {
+      const { baseTitle, key, slot } = parsePairFilename(f.name);
+      if (!map.has(key)) map.set(key, { title: baseTitle, desc: '', dayFile: null, dayUrl: '', nightFile: null, nightUrl: '' });
+      const entry = map.get(key);
+      const u = URL.createObjectURL(f);
+      if (slot === 'night') { entry.nightFile = f; entry.nightUrl = u; }
+      else { entry.dayFile = f; entry.dayUrl = u; }
+    }
+    for (const entry of map.values()) {
+      // Si solo subieron un archivo con palabra "noche", úsalo también como base para que nunca quede vacío
+      if (!entry.dayUrl && entry.nightUrl) { entry.dayUrl = entry.nightUrl; entry.dayFile = entry.nightFile; }
+      viewsState.push(entry);
+    }
+    batchViewsInput.value = '';
+    renderViewsBuilder();
+  };
+
+  // --- SECCIÓN 4: CONSTRUCTOR DE AMBIENTES INTERIORES CON DÍA Y NOCHE ---
+  const roomsListEl = el('div', { className: 'builder-list' });
+
+  function renderRoomsBuilder() {
+    roomsListEl.textContent = '';
+    roomsState.forEach((rm, idx) => {
+      const daySlot = createImageSlot('☀ Ambiente de DÍA', 'Luz natural diurna', (f, u) => { rm.dayFile = f; rm.dayUrl = u; }, rm.dayUrl);
+      const nightSlot = createImageSlot('☾ Ambiente de NOCHE', 'Mismo encuadre con luces encendidas', (f, u) => { rm.nightFile = f; rm.nightUrl = u; }, rm.nightUrl);
+      const lvlSelect = el('select', { onchange: e => { rm.level = e.target.value; } },
+        ...['PLANTA BAJA', 'PLANTA ALTA', 'TERRAZA / EXTERIOR', 'SUBSUELO'].map(l => el('option', { value: l, textContent: l, selected: rm.level === l }))
+      );
+
+      roomsListEl.append(el('div', { className: 'pair-card' },
+        el('div', { className: 'pair-top' },
+          el('strong', { textContent: `AMBIENTE 0${idx + 1}` }),
+          el('div', { className: 'pair-actions' },
+            idx > 0 ? el('button', { type: 'button', textContent: '↑', onclick: () => { [roomsState[idx - 1], roomsState[idx]] = [roomsState[idx], roomsState[idx - 1]]; renderRoomsBuilder(); } }) : null,
+            el('button', { type: 'button', textContent: 'Quitar ✕', onclick: () => { roomsState.splice(idx, 1); renderRoomsBuilder(); } })
+          )
+        ),
+        el('div', { className: 'pair-grid' },
+          el('div', { style: 'display:flex;flex-direction:column;gap:8px' },
+            el('input', { value: rm.title, placeholder: 'Nombre (ej. Sala Doble Altura)', oninput: e => { rm.title = e.target.value; } }),
+            lvlSelect,
+            el('input', { value: rm.info, placeholder: 'm² y materiales (ej. 45 m² · Nogal y travertino)', oninput: e => { rm.info = e.target.value; } })
+          ),
+          daySlot,
+          nightSlot
+        )
+      ));
+    });
+  }
+
+  const batchRoomsInput = el('input', { type: 'file', accept: 'image/*', multiple: true });
+  batchRoomsInput.onchange = () => {
+    const map = new Map();
+    for (const f of batchRoomsInput.files) {
+      const { baseTitle, key, slot } = parsePairFilename(f.name);
+      if (!map.has(key)) map.set(key, { title: baseTitle, level: 'PLANTA BAJA', info: '', dayFile: null, dayUrl: '', nightFile: null, nightUrl: '' });
+      const entry = map.get(key);
+      const u = URL.createObjectURL(f);
+      if (slot === 'night') { entry.nightFile = f; entry.nightUrl = u; }
+      else { entry.dayFile = f; entry.dayUrl = u; }
+    }
+    for (const entry of map.values()) {
+      if (!entry.dayUrl && entry.nightUrl) { entry.dayUrl = entry.nightUrl; entry.dayFile = entry.nightFile; }
+      roomsState.push(entry);
+    }
+    batchRoomsInput.value = '';
+    renderRoomsBuilder();
+  };
+
+  // --- SECCIÓN 5: PLANOS Y CARPETA DE DOCUMENTOS ---
+  const plansPreview = el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px' });
+  const plansInput = el('input', { type: 'file', accept: 'image/*', multiple: true });
+  plansInput.onchange = () => {
+    for (const f of plansInput.files) {
+      plansState.push({ title: f.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' '), file: f, url: URL.createObjectURL(f) });
+    }
+    plansPreview.replaceChildren(...plansState.map(pl => el('span', { style: 'font-size:12px;padding:4px 9px;background:var(--card);border:1px solid var(--ln);border-radius:3px', textContent: `Plano: ${pl.title}` })));
+  };
+
+  const docsPreview = el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px' });
+  const docsInput = el('input', { type: 'file', accept: 'image/*,video/*,.pdf', multiple: true });
+  docsInput.onchange = () => {
+    for (const f of docsInput.files) docsFiles.push(f);
+    docsPreview.replaceChildren(...docsFiles.map(f => el('span', { style: 'font-size:12px;padding:4px 9px;background:var(--card);border:1px solid var(--ln);border-radius:3px', textContent: f.name || 'Archivo' })));
+  };
+
+  // Cargar proyecto existente en el editor para añadir o corregir vistas Día/Noche
+  function loadProjectIntoEditor(proj) {
+    editingId = proj.id;
+    inName.value = proj.name || '';
+    inClient.value = proj.historia || '';
+    inArea.value = proj.area || '';
+    inDesc.value = proj.desc || '';
+    coverState = { dayFile: null, dayUrl: proj.day?.url || '', nightFile: null, nightUrl: proj.night?.url || '' };
+    coverDaySlot.setUrl(coverState.dayUrl);
+    coverNightSlot.setUrl(coverState.nightUrl);
+    refreshCoverPreview();
+
+    viewsState = getViews3D(proj).map(v => ({
+      title: v.name, desc: v.desc || '', dayFile: null, dayUrl: v.dayUrl, nightFile: null, nightUrl: v.nightUrl || ''
+    }));
+    renderViewsBuilder();
+
+    roomsState = getRooms(proj).map(r => ({
+      title: r.name, level: r.level || 'PLANTA BAJA', info: r.info || '', dayFile: null, dayUrl: r.dayUrl, nightFile: null, nightUrl: r.nightUrl || ''
+    }));
+    renderRoomsBuilder();
+
+    plansState = (proj.plans || (proj.plan ? [proj.plan] : [])).map(pl => ({ title: pl.name || 'Planta', file: null, url: pl.url }));
+    docsFiles = [...(proj.files || [])];
+    publishBtn.textContent = `Actualizar proyecto "${proj.name}"`;
+    wrap.scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Subida a Supabase Storage o Blob local
+  async function uploadAsset(fileOrExisting, fallbackUrl = '', customName = '') {
+    if (!fileOrExisting && !fallbackUrl) return null;
+    if (fileOrExisting instanceof File) {
+      const clean = customName || fileOrExisting.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ');
+      if (sb) {
+        const ext = (fileOrExisting.name.split('.').pop() || 'jpg').toLowerCase();
+        const path = crypto.randomUUID() + '.' + ext;
+        const { error } = await sb.storage.from('proyectos').upload(path, fileOrExisting);
+        if (error) throw error;
+        const publicUrl = sb.storage.from('proyectos').getPublicUrl(path).data.publicUrl;
+        return { name: clean, type: fileOrExisting.type || 'image/jpeg', url: publicUrl };
+      }
+      return { name: clean, type: fileOrExisting.type || 'image/jpeg', url: URL.createObjectURL(fileOrExisting) };
+    }
+    if (fileOrExisting && fileOrExisting.url) return fileOrExisting;
+    return fallbackUrl ? { name: customName || 'Imagen', type: 'image/jpeg', url: fallbackUrl } : null;
+  }
+
+  const pubStatus = el('span', { role: 'status', style: 'margin-left:12px;font-size:14px' });
+  const publishBtn = el('button', {
+    className: 'main-btn',
+    type: 'button',
+    style: 'padding:13px 26px;font-size:13.5px',
+    textContent: 'Publicar proyecto en el portal',
+    onclick: async e => {
+      const name = inName.value.trim();
+      if (!name) { pubStatus.textContent = 'Escribe el nombre del proyecto antes de publicar.'; return; }
+      e.target.disabled = true;
+      pubStatus.textContent = 'Subiendo y sincronizando versiones Día / Noche…';
+
+      try {
+        const dayCover = await uploadAsset(coverState.dayFile, coverState.dayUrl, name + ' Día');
+        const nightCover = await uploadAsset(coverState.nightFile, coverState.nightUrl, name + ' Noche');
+
+        const finalViews = [];
+        for (let i = 0; i < viewsState.length; i++) {
+          const v = viewsState[i];
+          if (!v.dayFile && !v.dayUrl && !v.nightFile && !v.nightUrl) continue;
+          const dAsset = await uploadAsset(v.dayFile, v.dayUrl || v.nightUrl, v.title);
+          const nAsset = (v.nightFile || v.nightUrl) ? await uploadAsset(v.nightFile, v.nightUrl, v.title + ' Noche') : null;
+          finalViews.push({
+            name: v.title.trim() || `Ángulo 0${i + 1}`,
+            tag: `Ángulo 0${finalViews.length + 1}`,
+            desc: v.desc.trim() || inDesc.value.trim(),
+            dayUrl: dAsset.url,
+            nightUrl: nAsset ? nAsset.url : ''
+          });
+        }
+
+        const finalRooms = [];
+        for (let i = 0; i < roomsState.length; i++) {
+          const r = roomsState[i];
+          if (!r.dayFile && !r.dayUrl && !r.nightFile && !r.nightUrl) continue;
+          const dAsset = await uploadAsset(r.dayFile, r.dayUrl || r.nightUrl, r.title);
+          const nAsset = (r.nightFile || r.nightUrl) ? await uploadAsset(r.nightFile, r.nightUrl, r.title + ' Noche') : null;
+          finalRooms.push({
+            name: r.title.trim() || `Ambiente 0${i + 1}`,
+            level: r.level || 'PLANTA BAJA',
+            info: r.info.trim(),
+            dayUrl: dAsset.url,
+            nightUrl: nAsset ? nAsset.url : '',
+            x: 24 + ((i * 22) % 58),
+            y: 36 + ((i * 17) % 30)
+          });
+        }
+
+        const finalPlans = [];
+        for (const pl of plansState) {
+          const pAsset = await uploadAsset(pl.file, pl.url, pl.title);
+          if (pAsset) finalPlans.push({ name: pl.title || pAsset.name, url: pAsset.url });
+        }
+
+        const finalDocs = [];
+        for (const docItem of docsFiles) {
+          const dAsset = await uploadAsset(docItem, docItem.url || '', docItem.name);
+          if (dAsset) finalDocs.push(dAsset);
+        }
+
+        const primaryDay = dayCover || (finalViews[0] ? { name, url: finalViews[0].dayUrl, type: 'image/jpeg' } : null);
+        const primaryNight = nightCover || (finalViews[0]?.nightUrl ? { name: name + ' Noche', url: finalViews[0].nightUrl, type: 'image/jpeg' } : null);
+
+        const projectData = {
+          name,
+          historia: inClient.value.trim(),
+          area: inArea.value.trim(),
+          desc: inDesc.value.trim(),
+          day: primaryDay,
+          night: primaryNight,
+          facades: finalViews.length ? finalViews : (primaryDay ? [{ name: 'Fachada Principal', desc: inDesc.value.trim(), dayUrl: primaryDay.url, nightUrl: primaryNight?.url || '' }] : []),
+          views3d: finalViews,
+          plan: finalPlans[0] || null,
+          plans: finalPlans,
+          rooms: finalRooms,
+          files: finalDocs
+        };
+
+        const id = editingId || Date.now().toString(36);
+        if (sb) {
+          const { error } = await sb.from('projects').upsert({ id, data: projectData });
+          if (error) throw error;
+        }
+
+        items = [{ ...projectData, id }, ...items.filter(x => x.id !== id)];
+        editingId = null;
+        pubStatus.textContent = '';
+        location.hash = `p-${id}-${finalViews.length ? 'modelo' : 'exterior'}`;
+      } catch (err) {
+        pubStatus.textContent = 'No se pudo publicar: ' + err.message;
+      }
+      e.target.disabled = false;
+    }
+  });
+
+  renderManageProjects();
+
+  wrap.append(
+    el('div', { className: 'ph' },
+      el('h1', { textContent: 'MI PANEL · MARCOS JIMENEZ' }),
+      modeNote
+    ),
+
+    el('section', {},
+      el('h2', { textContent: 'PROYECTOS EN PORTAFOLIO' }),
+      manageList
+    ),
+
+    el('section', {},
+      el('h2', { textContent: '1. DATOS Y PORTADA DEL PROYECTO (DÍA + NOCHE)' }),
+      el('div', { className: 'campos' },
+        el('label', {}, el('span', { className: 'field-label', textContent: 'Nombre del proyecto *' }), inName),
+        el('label', { className: 'ancho' }, el('span', { className: 'field-label', textContent: 'La historia del proyecto' }), inClient),
+        el('label', {}, el('span', { className: 'field-label', textContent: 'Superficie / Niveles' }), inArea),
+        el('label', { className: 'ancho' }, el('span', { className: 'field-label', textContent: 'Descripción arquitectónica' }), inDesc)
+      ),
+      el('div', { className: 'campos' }, coverDaySlot, coverNightSlot),
+      coverLivePreviewHolder
+    ),
+
+    el('section', {},
+      el('div', { className: 'sec-head' },
+        el('div', {},
+          el('h2', { style: 'margin-bottom:3px', textContent: '2. VISTAS 3D Y FACHADAS (VERSIÓN DÍA + NOCHE POR CADA ÁNGULO)' }),
+          el('p', { style: 'color:var(--mut);font-size:13.5px', textContent: 'Cada ángulo tiene su casilla de Día y de Noche del mismo encuadre. Si omites la de Noche, el visor genera la atmósfera nocturna sobre el mismo render.' })
+        ),
+        el('button', {
+          type: 'button',
+          textContent: '+ Agregar ángulo / vista 3D',
+          onclick: () => { viewsState.push({ title: '', desc: '', dayFile: null, dayUrl: '', nightFile: null, nightUrl: '' }); renderViewsBuilder(); }
+        })
+      ),
+      el('div', { className: 'batch-zone' },
+        el('b', { textContent: 'Subida rápida inteligente por pares (arrastra varios renders juntos)' }),
+        el('small', { textContent: 'Ejemplo: "01 Fachada - Dia.jpg" y "01 Fachada - Noche.jpg" se emparejan solos automáticamente con su título limpio.' }),
+        batchViewsInput
+      ),
+      viewsListEl
+    ),
+
+    el('section', {},
+      el('div', { className: 'sec-head' },
+        el('div', {},
+          el('h2', { style: 'margin-bottom:3px', textContent: '3. AMBIENTES INTERIORES (RECORRIDO DÍA + NOCHE)' }),
+          el('p', { style: 'color:var(--mut);font-size:13.5px', textContent: 'Agrega cada espacio interior con su versión de luz natural diurna y su versión de iluminación nocturna encendida.' })
+        ),
+        el('button', {
+          type: 'button',
+          textContent: '+ Agregar ambiente interior',
+          onclick: () => { roomsState.push({ title: '', level: 'PLANTA BAJA', info: '', dayFile: null, dayUrl: '', nightFile: null, nightUrl: '' }); renderRoomsBuilder(); }
+        })
+      ),
+      el('div', { className: 'batch-zone' },
+        el('b', { textContent: 'Subida rápida de ambientes por pares (Día / Noche)' }),
+        el('small', { textContent: 'Ejemplo: "Sala Principal - Dia.jpg" + "Sala Principal - Noche.jpg".' }),
+        batchRoomsInput
+      ),
+      roomsListEl
+    ),
+
+    el('section', {},
+      el('h2', { textContent: '4. PLANOS Y CARPETA TÉCNICA DEL CLIENTE' }),
+      el('div', { className: 'campos' },
+        el('div', {},
+          el('label', { className: 'drop' },
+            el('b', { textContent: 'Subir Planos Arquitectónicos' }),
+            el('small', { textContent: 'Una o varias plantas en JPG / PNG' }),
+            plansInput
+          ),
+          plansPreview
+        ),
+        el('div', {},
+          el('label', { className: 'drop' },
+            el('b', { textContent: 'Documentos para Carpeta' }),
+            el('small', { textContent: 'PDFs, memorias, láminas o videos descargables' }),
+            docsInput
+          ),
+          docsPreview
+        )
+      ),
+      el('div', { style: 'margin-top:18px' }, publishBtn, pubStatus)
+    ),
+
+    el('section', {},
+      el('h2', { textContent: 'MI FOTO DE PERFIL (PÁGINA DE CONTACTO)' }),
+      el('div', { className: 'campos' },
+        el('label', { className: 'drop' },
+          el('b', { textContent: 'Seleccionar retrato vertical' }),
+          el('small', { textContent: 'JPG o PNG · Aparece junto a tus datos de contacto' }),
+          profileInput,
+          profilePreview
+        )
+      ),
+      saveProfileBtn,
+      profileMsg
+    )
+  );
+
+  return wrap;
+}
+
+// ============================================================================
+// 12) ACCESO DEL AUTOR, ENRUTADOR Y TEMA CLARO / OSCURO PERSISTENTE
+// ============================================================================
+const login = el('div', { className: 'panel' });
+login.innerHTML = `
+  <section>
+    <h2>ACCESO DEL AUTOR · MARCOS JIMENEZ</h2>
+    <p style="color:var(--mut);margin-bottom:14px">Inicia sesión con tu correo autorizado en Supabase para publicar o editar expedientes.</p>
+    <div class="campos">
+      <label><span class="field-label">Correo electrónico</span><input id="le" type="email" autocomplete="email"></label>
+      <label><span class="field-label">Contraseña</span><input id="lp" type="password" autocomplete="current-password"></label>
+    </div>
+    <button class="main-btn" id="in" type="button">Entrar a Mi panel</button>
+    <span id="lm" role="status" style="margin-left:10px;font-size:14px"></span>
+  </section>
+`;
+login.querySelector('#in').onclick = async () => {
+  const { error } = await sb.auth.signInWithPassword({
+    email: login.querySelector('#le').value,
+    password: login.querySelector('#lp').value
+  });
+  login.querySelector('#lm').textContent = error ? 'Correo o contraseña incorrectos.' : '';
+};
+
+function render() {
+  const h = location.hash.slice(1).split('-');
+  const m = $('m'), f = $('f');
+  m.textContent = '';
+  f.textContent = '';
+
+  if (h[0] === 'p') {
+    const stepKey = h[h.length - 1];
+    const projId = h.slice(1, -1).join('-') || h[1];
+    const p = all().find(x => x.id === projId);
+    if (!p) { m.append(home()); return; }
+
+    const k = Math.max(0, ST.findIndex(s => s[0] === stepKey));
+    m.append([exterior, modelo, planos, recorrido, carpeta][k](p));
+
+    ST.forEach((s, i) => {
+      const a = el('a', { href: `#p-${p.id}-${s[0]}`, textContent: s[1] });
+      if (i === k) a.ariaCurrent = 'step';
+      f.append(a);
+    });
+    const n = ST[k + 1];
+    f.append(el('a', {
+      className: 'next',
+      href: n ? `#p-${p.id}-${n[0]}` : '#contacto',
+      textContent: n ? 'Seguir a ' + n[1] + ' →' : 'Conversemos →'
+    }));
+  } else if (h[0] === 'subir') {
+    m.append(sb && !session ? login : buildPanelUI());
+  } else if (h[0] === 'contacto') {
+    m.append(contacto());
+  } else {
+    m.append(home());
+  }
+}
+
+const markNav = () => {
+  const cur = location.hash || '#inicio';
+  document.querySelectorAll('header a:not(.logo)').forEach(a => {
+    a.ariaCurrent = a.getAttribute('href') === cur ? 'page' : null;
+  });
+};
+
+let lastProj = '';
+addEventListener('hashchange', () => {
+  markNav();
+  $('m').scrollTop = 0;
+  const parts = location.hash.slice(1).split('-');
+  const id = parts.slice(1, -1).join('-') || parts[1] || '';
+  if (id !== lastProj) { ri = 0; vi3d = 0; lastProj = id; }
+  const m = $('m');
+  m.style.animation = 'none';
+  render();
+  m.offsetWidth;
+  m.style.animation = '';
+});
+
+async function loadFromSupabase() {
+  const { data, error } = await sb.from('projects').select('*').order('created_at', { ascending: false });
+  if (error) {
+    $('m').prepend(el('p', { className: 'pad', textContent: 'No se pudieron cargar los proyectos desde Supabase.' }));
+    return;
+  }
+  const yo = data.find(r => r.id.startsWith('perfil-') && r.data?.foto);
+  const orden = data.find(r => r.id.startsWith('perfil-orden-'));
+  if (orden) primero = orden.data.primero;
+  if (yo && yo.data?.foto) CONTACTO.foto = yo.data.foto;
+  items = data.filter(r => !r.id.startsWith('perfil-')).map(r => ({ ...r.data, id: r.id }));
+  render();
+}
+
+if (sb) {
+  sb.auth.onAuthStateChange((e, s) => {
+    session = s;
+    if (location.hash === '#subir') render();
+  });
+  loadFromSupabase();
+}
+
+// Conmutador persistente Modo claro / Modo oscuro
+const isDark = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')) === 'dark';
+const updateThemeBtn = () => { $('tema').textContent = isDark() ? 'Modo claro' : 'Modo oscuro'; };
+$('tema').onclick = () => {
+  const next = isDark() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('tema', next); } catch (e) {}
+  updateThemeBtn();
+};
+
+updateThemeBtn();
+markNav();
 render();
+
+// --- WhatsApp siempre a mano, título por vista y aviso de proyectos de muestra ---
+DEMOS.forEach(d => d.name += ' (muestra)');
+const flota = el('a', { className: 'flota', textContent: 'WhatsApp', target: '_blank', rel: 'noopener', href: 'https://wa.me/' + CONTACTO.whatsapp + '?text=' + encodeURIComponent('Hola Marcos, quiero conversar sobre un proyecto.') });
+document.body.append(flota);
+const ajustar = () => {
+  flota.hidden = ['#contacto', '#subir'].includes(location.hash) || location.hash.startsWith('#p-');
+  const p = all().find(x => location.hash.startsWith('#p-' + x.id + '-'));
+  document.title = (p ? p.name : 'Proyectos y obra') + ' | MARCOS JIMENEZ';
+};
+addEventListener('hashchange', ajustar);
+ajustar();
+render();
+
+// --- Elegir el proyecto de portada ---
+function seccionPortada(w) {
+  let sel = w.querySelector('#primero');
+  if (!sel) {
+    sel = el('select', { id: 'primero', ariaLabel: 'Proyecto que se muestra primero' });
+    const msg = el('span', { role: 'status' });
+    const guardar = el('button', { type: 'button', className: 'main-btn', textContent: 'Mostrar primero', onclick: async () => {
+      primero = sel.value;
+      try { localStorage.setItem('primero', primero); } catch (e) {}
+      if (!sb) { msg.textContent = ' Guardado en este navegador.'; return; }
+      const { error } = await sb.from('projects').insert({ id: 'perfil-orden-' + Date.now(), data: { primero } });
+      msg.textContent = error ? ' No se pudo guardar. Inicia sesión e inténtalo de nuevo.' : ' Portada publicada.';
+    } });
+    const sec = el('section', {}, el('h2', { textContent: 'Portada del inicio' }), el('p', { textContent: 'Elige el proyecto que verán primero.' }), sel, guardar, msg);
+    w.querySelector(':scope > section')?.before(sec);
+  }
+  sel.replaceChildren(...all().map(p => el('option', { value: p.id, textContent: p.name })));
+}
+
+// --- Panel con identidad de la marca ---
+const icono = t => /portada del inicio/i.test(t) ? 'proy' : /foto/i.test(t) ? 'yo' : /plano|carpeta/i.test(t) ? 'plano' : /ambiente|interior/i.test(t) ? 'puerta' : /vista|portada|d[ií]a/i.test(t) ? 'sol' : /gesti|publicados|mis /i.test(t) ? 'panel' : 'datos';
+function vestirPanel() {
+  const w = $('m').querySelector('.panel');
+  if (!w || w === login) return;
+  seccionPortada(w);
+  if (w.classList.contains('dash')) return;
+  const secs = [...w.querySelectorAll(':scope > section')];
+  if (secs.length < 2) return;
+  w.classList.add('dash');
+  w.querySelector(':scope > .ph')?.remove();
+  const nota = w.querySelector('#mode');
+  const lado = el('nav', { className: 'lado' });
+  secs.forEach(sec => {
+    const h = sec.querySelector('h2');
+    if (!h) return;
+    const nombre = h.textContent.replace(/^\s*\d+\.\s*/, '').split('(')[0].trim(), k = icono(nombre);
+    h.textContent = nombre;
+    h.prepend(el('b', {}, el('span', { className: 'ico i-' + k })));
+    lado.append(el('button', { type: 'button', onclick: () => sec.scrollIntoView({ behavior: 'smooth' }) }, el('span', { className: 'ico i-' + k }), nombre.toLowerCase().replace(/^./, c => c.toUpperCase())));
+  });
+  const cab = el('div', { className: 'cabeza' }, el('h1', { textContent: 'Mi estudio' }));
+  if (nota) cab.append(nota);
+  w.prepend(cab, lado);
+}
+new MutationObserver(vestirPanel).observe($('m'), { childList: true });
+vestirPanel();
 </script>
 </body>
 </html>
